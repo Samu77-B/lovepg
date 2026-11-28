@@ -9,15 +9,15 @@ function lpg_format_story_description($text) {
 $stories = [
     [
         'title' => 'Christmas Tree Lights 2026',
-        'description' => 'Join us at Palmers Green Town Centre for the Christmas Tree Lights switch-on.
+        'description' => 'The Palmers Green Town Centre Christmas Tree Lights are now lit at The Triangle.
 
-**Thursday 26th November 2026 · 3:30 PM at The Triangle**
-Christmas carol singing by Adorned Community Gospel Choir (https://adornedgospelchoir.com/) and St Monica\'s School Choir.
+**Switched on Thursday 26th November 2026**
+Thank you to everyone who came. Carol singing by Adorned Community Gospel Choir (https://adornedgospelchoir.com/) and St Monica\'s School Choir. Watch the switch-on: https://www.youtube.com/watch?v=dInjnIB-Sz8
 
-As your 2026 sponsors, Hommix and Bloomsbury Court Interiors invite you. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council. Please support your local shops in Palmers Green.',
+Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council. 2026 sponsors: Hommix and Bloomsbury Court Interiors. Please support your local shops in Palmers Green.',
         'author' => 'LOVEPALMERSGREEN',
-        'image_url_mobile' => 'images/christmas2026-poster.jpg',
-        'image_url_desktop' => 'images/christmas2026-poster.jpg',
+        'image_url_mobile' => 'images/xmas-lights-2026-tree.jpg',
+        'image_url_desktop' => 'images/xmas-lights-2026-tree.jpg',
         'created_date' => '2026-11-17'
     ],
     [

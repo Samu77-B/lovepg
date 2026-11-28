@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>Love Palmers Green | Businesses, Events &amp; Living in Palmers Green, North London N13</title>
-  <meta content="Love Palmers Green is the Green Lanes Business Association for Palmers Green, North London N13. Find local business information, a shopping directory, and community events including Christmas Tree Lights at The Triangle on 26 November 2026. A practical guide if you are moving to Palmers Green, London." name="description">
+  <meta content="Love Palmers Green is the Green Lanes Business Association for Palmers Green, North London N13. Find local business information, a shopping directory, and community events. The Palmers Green Christmas tree is lit at The Triangle after the 26 November 2026 switch-on. A practical guide if you are moving to Palmers Green, London." name="description">
   <meta name="keywords" content="Palmers Green, Palmers Green North London, moving to Palmers Green, Palmers Green N13, North London businesses, North London events, Green Lanes Palmers Green, Palmers Green area, Palmers Green shopping, The Triangle Palmers Green, Green Lanes Business Association, GLBA, Love Palmers Green, Enfield, local business directory, Christmas Tree Lights Palmers Green">
   <meta name="author" content="Love Palmers Green">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -38,11 +38,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="<?php echo htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8'); ?>">
   <meta content="Love Palmers Green | Businesses, Events &amp; Living in Palmers Green, North London N13" property="og:title">
-  <meta content="Love Palmers Green is the Green Lanes Business Association for Palmers Green, North London N13. Find local business information, a shopping directory, and community events including Christmas Tree Lights at The Triangle on 26 November 2026. A practical guide if you are moving to Palmers Green, London." property="og:description">
-  <meta property="og:image" content="<?php echo $protocol . $domain; ?>/images/christmas2026-poster.jpg">
-  <meta property="og:image:width" content="764">
-  <meta property="og:image:height" content="1024">
-  <meta property="og:image:alt" content="Palmers Green Town Centre Christmas Tree Lights 2026, Thursday 26 November at The Triangle">
+  <meta content="Love Palmers Green is the Green Lanes Business Association for Palmers Green, North London N13. Find local business information, a shopping directory, and community events. The Palmers Green Christmas tree is lit at The Triangle after the 26 November 2026 switch-on. A practical guide if you are moving to Palmers Green, London." property="og:description">
+  <meta property="og:image" content="<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-tree.jpg">
+  <meta property="og:image:alt" content="The Palmers Green Christmas tree lit at The Triangle after the 2026 switch-on">
   <meta property="og:locale" content="en_GB">
   <meta property="og:site_name" content="Love Palmers Green">
   
@@ -50,9 +48,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@LovePalmersGreen">
   <meta content="Love Palmers Green | Businesses, Events &amp; Living in Palmers Green, North London N13" property="twitter:title">
-  <meta content="Love Palmers Green is the Green Lanes Business Association for Palmers Green, North London N13. Find local business information, a shopping directory, and community events including Christmas Tree Lights at The Triangle on 26 November 2026. A practical guide if you are moving to Palmers Green, London." property="twitter:description">
-  <meta name="twitter:image" content="<?php echo $protocol . $domain; ?>/images/christmas2026-poster.jpg">
-  <meta name="twitter:image:alt" content="Palmers Green Town Centre Christmas Tree Lights 2026, Thursday 26 November at The Triangle">
+  <meta content="Love Palmers Green is the Green Lanes Business Association for Palmers Green, North London N13. Find local business information, a shopping directory, and community events. The Palmers Green Christmas tree is lit at The Triangle after the 26 November 2026 switch-on. A practical guide if you are moving to Palmers Green, London." property="twitter:description">
+  <meta name="twitter:image" content="<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-tree.jpg">
+  <meta name="twitter:image:alt" content="The Palmers Green Christmas tree lit at The Triangle after the 2026 switch-on">
   
   <meta content="width=device-width, initial-scale=1" name="viewport">
   
@@ -82,7 +80,7 @@
     "url": "<?php echo htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8'); ?>",
     "logo": "<?php echo $protocol . $domain; ?>/images/LPG_2025_Long_logo_White03.png",
     "image": [
-      "<?php echo $protocol . $domain; ?>/images/christmas2026-poster.jpg",
+      "<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-tree.jpg",
       "<?php echo $protocol . $domain; ?>/images/LPG-Xmas2025-PillerBox.jpg",
       "<?php echo $protocol . $domain; ?>/images/LPG_2025_Long_logo_White03.png"
     ],
@@ -350,10 +348,10 @@
       },
       {
         "@type": "Question",
-        "name": "When is the Palmers Green Christmas Tree Lights switch-on 2026?",
+        "name": "When were the Palmers Green Christmas Tree Lights switched on in 2026?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Christmas Tree Lights will be switched on on Thursday 26 November 2026, starting at 3:30 PM at The Triangle, Palmers Green Town Centre. Christmas carol singing is by Adorned Community Gospel Choir and St Monica's School Choir. The event is organised by Love Palmers Green / GLBA, in association with Enfield Council, and invited by 2026 sponsors Hommix and Bloomsbury Court Interiors. For Christmas advertising, contact Costas on 07943 198 198 or costas@lovepalmersgreen.com."
+          "text": "The Palmers Green Town Centre Christmas Tree Lights were switched on on Thursday 26 November 2026 at 3:30 PM at The Triangle. The tree is now lit. Carol singing was by Adorned Community Gospel Choir and St Monica's School Choir. Watch the switch-on at https://www.youtube.com/watch?v=dInjnIB-Sz8. The event was organised by Love Palmers Green / GLBA, in association with Enfield Council, with 2026 sponsors Hommix and Bloomsbury Court Interiors."
         }
       },
       {
@@ -385,7 +383,7 @@
         "name": "What events are on in Palmers Green and North London?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Love Palmers Green organises community events in Palmers Green Town Centre, including Christmas Tree Lights at The Triangle on Thursday 26 November 2026 at 3:30 PM, and a Christmas Stocking Hunt prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. Aksular Restaurant is offering 10% off on Thursday 26 November 2026 (drinks and set menus excluded) and is taking part in the stocking hunt. Upcoming events are listed on lovepalmersgreen.com."
+          "text": "Love Palmers Green organises community events in Palmers Green Town Centre. The Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026 and the tree is now lit. Watch the switch-on at https://www.youtube.com/watch?v=dInjnIB-Sz8. Next is the Christmas Stocking Hunt prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. Upcoming events are listed on lovepalmersgreen.com."
         }
       }
     ]
@@ -400,12 +398,26 @@
       {
         "@type": "Event",
         "name": "Christmas Tree Lights",
-        "description": "Palmers Green Town Centre Christmas Tree Lights switch-on at The Triangle, with carol singing by Adorned Community Gospel Choir and St Monica's School Choir. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council. Invited by 2026 sponsors Hommix and Bloomsbury Court Interiors.",
+        "description": "The Palmers Green Town Centre Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026. The tree is now lit. Carol singing by Adorned Community Gospel Choir and St Monica's School Choir. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council. 2026 sponsors Hommix and Bloomsbury Court Interiors.",
         "startDate": "2026-11-26T15:30:00+00:00",
+        "endDate": "2026-11-26T17:00:00+00:00",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
-        "image": "<?php echo $protocol . $domain; ?>/images/christmas2026-poster.jpg",
+        "image": [
+          "<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-tree.jpg",
+          "<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-community.jpg",
+          "<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-elves.jpg"
+        ],
         "url": "<?php echo $protocol . $domain; ?>/index.php#christmas-2026",
+        "recordedIn": {
+          "@type": "VideoObject",
+          "name": "Palmers Green Christmas Tree Lights switch-on 2026",
+          "description": "Video of the Palmers Green Town Centre Christmas Tree Lights switch-on at The Triangle on Thursday 26 November 2026.",
+          "thumbnailUrl": "<?php echo $protocol . $domain; ?>/images/xmas-lights-2026-tree.jpg",
+          "uploadDate": "2026-11-26",
+          "embedUrl": "https://www.youtube.com/embed/dInjnIB-Sz8",
+          "contentUrl": "https://www.youtube.com/watch?v=dInjnIB-Sz8"
+        },
         "location": {
           "@type": "Place",
           "name": "The Triangle, Palmers Green",
@@ -597,6 +609,77 @@
       align-items: center;
       gap: 40px;
     }
+
+    #christmas-2026 .festive-content {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 24px;
+    }
+
+    #christmas-2026 .festive-santa-image {
+      width: 100%;
+    }
+
+    #christmas-2026 .festive-santa-image img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      object-position: center 70%;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .lights-video {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      margin: 8px 0 24px 0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #111;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    }
+
+    .lights-video iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .lights-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 14px;
+      margin: 0 0 28px 0;
+    }
+
+    .lights-gallery a {
+      display: block;
+      line-height: 0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .lights-gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .festive-watch-link {
+      display: inline-block;
+      padding: 10px 16px;
+      background: linear-gradient(to bottom, #555555, #333333, #222222);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 600;
+      width: fit-content;
+      margin-top: 4px;
+    }
     
     .festive-santa-image {
       flex-shrink: 0;
@@ -742,6 +825,22 @@
       .festive-santa-image {
         width: 250px;
       }
+
+      #christmas-2026 .festive-santa-image {
+        width: 100%;
+      }
+
+      #christmas-2026 .festive-santa-image img {
+        height: 260px;
+      }
+
+      .lights-gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .lights-gallery img {
+        height: 200px;
+      }
       
       .festive-subtitle {
         font-size: 1.3em;
@@ -799,6 +898,14 @@
       
       .festive-santa-image {
         width: 200px;
+      }
+
+      #christmas-2026 .festive-santa-image {
+        width: 100%;
+      }
+
+      #christmas-2026 .festive-santa-image img {
+        height: 220px;
       }
       
       .festive-subtitle {
@@ -1313,24 +1420,41 @@
   <section class="festive-featured-story christmas" id="christmas-2026" aria-labelledby="christmas-title">
     <div class="festive-content">
       <div class="festive-santa-image">
-        <img src="images/christmas2026-poster.jpg" alt="Palmers Green Town Centre Christmas Tree Lights 2026 poster, Thursday 26 November at The Triangle">
+        <img src="images/xmas-lights-2026-tree.jpg" alt="The Palmers Green Christmas tree lit at The Triangle after the 2026 switch-on">
       </div>
       <div class="festive-text-content">
-        <span class="halloween-sponsor">2026 sponsors: Hommix and Bloomsbury Court Interiors</span>
+        <span class="halloween-sponsor">The lights are lit</span>
         <p class="festive-subtitle">Thursday 26th November 2026</p>
         <h2 class="festive-title" id="christmas-title">Christmas Tree Lights</h2>
-        <p class="festive-dates">3:30 PM · The Triangle, Palmers Green Town Centre</p>
-        <p class="festive-description">As your 2026 sponsors, Hommix and Bloomsbury Court Interiors invite you to Palmers Green Town Centre for the Christmas Tree Lights switch-on.</p>
-        <p class="festive-details">Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council. Please support your local shops in Palmers Green.</p>
+        <p class="festive-dates">The Triangle, Palmers Green Town Centre</p>
+        <p class="festive-description">Thank you to everyone who came to the switch-on. The Christmas tree is now lit at The Triangle.</p>
+        <p class="festive-details">Carol singing by <a href="https://adornedgospelchoir.com/" target="_blank" rel="noopener noreferrer">Adorned Community Gospel Choir</a> and St Monica’s School Choir. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council, with thanks to 2026 sponsors Hommix and Bloomsbury Court Interiors. Please support your local shops in Palmers Green.</p>
+        <a class="festive-watch-link" href="https://www.youtube.com/watch?v=dInjnIB-Sz8" target="_blank" rel="noopener noreferrer">Watch the switch-on</a>
       </div>
+    </div>
+
+    <div class="lights-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/dInjnIB-Sz8" title="Palmers Green Christmas Tree Lights switch-on 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+
+    <div class="lights-gallery">
+      <a href="images/xmas-lights-2026-tree.jpg" target="_blank" rel="noopener noreferrer">
+        <img src="images/xmas-lights-2026-tree.jpg" alt="Crowd at The Triangle as the Palmers Green Christmas tree lights shine">
+      </a>
+      <a href="images/xmas-lights-2026-community.jpg" target="_blank" rel="noopener noreferrer">
+        <img src="images/xmas-lights-2026-community.jpg" alt="Families and local guests at the Palmers Green Christmas Tree Lights switch-on">
+      </a>
+      <a href="images/xmas-lights-2026-elves.jpg" target="_blank" rel="noopener noreferrer">
+        <img src="images/xmas-lights-2026-elves.jpg" alt="Festive helpers at the Palmers Green Christmas Tree Lights switch-on">
+      </a>
     </div>
 
     <div class="halloween-subevents">
       <article class="halloween-subevent" id="christmas-carols">
         <img class="carol-bg" src="images/adorned-gospel-choir.jpg" alt="Adorned Community Gospel Choir">
         <h3>Christmas Carol Singing</h3>
-        <p><strong>Starting at 3:30 PM</strong></p>
-        <p>Live carol singing at The Triangle by <a href="https://adornedgospelchoir.com/" target="_blank" rel="noopener noreferrer">Adorned Community Gospel Choir</a> and St Monica’s School Choir.</p>
+        <p><strong>At the switch-on</strong></p>
+        <p>Carol singing at The Triangle by <a href="https://adornedgospelchoir.com/" target="_blank" rel="noopener noreferrer">Adorned Community Gospel Choir</a> and St Monica’s School Choir.</p>
       </article>
       <article class="halloween-subevent" id="christmas-sponsors">
         <h3>With thanks to our 2026 sponsors</h3>
@@ -1350,15 +1474,15 @@
 
   <section class="lpg-events-calendar" id="events" aria-labelledby="events-heading">
     <h2 id="events-heading">Upcoming Community Events</h2>
-    <p class="events-intro">Christmas Tree Lights at The Triangle, then a family stocking hunt — organised by Love Palmers Green / GLBA — plus festive restaurant offers along Green Lanes.</p>
+    <p class="events-intro">The Christmas tree is lit at The Triangle. Next: a family stocking hunt — organised by Love Palmers Green / GLBA — plus festive restaurant offers along Green Lanes.</p>
     <div class="lpg-events-grid">
       <article class="lpg-event-card christmas">
-        <img src="images/christmas2026-poster.jpg" alt="Palmers Green Town Centre Christmas Tree Lights 2026">
+        <img src="images/xmas-lights-2026-tree.jpg" alt="The Palmers Green Christmas tree lit at The Triangle">
         <div class="event-body">
-          <div class="event-date">Thursday 26 November 2026 · 3:30 PM</div>
+          <div class="event-date">Thursday 26 November 2026</div>
           <h3>Christmas Tree Lights</h3>
-          <p>Switch-on at The Triangle, Palmers Green Town Centre. Carol singing by <a href="https://adornedgospelchoir.com/" target="_blank" rel="noopener noreferrer">Adorned Community Gospel Choir</a> and St Monica’s School Choir.</p>
-          <a class="event-link" href="#christmas-2026">Event details</a>
+          <p>The tree is now lit at The Triangle. Watch the switch-on and see photos from the evening.</p>
+          <a class="event-link" href="#christmas-2026">Photos &amp; video</a>
         </div>
       </article>
       <article class="lpg-event-card christmas" id="stocking-hunt-2026">
@@ -1427,7 +1551,7 @@
           </article>
           <article>
             <h3>Local businesses and North London events</h3>
-            <p class="aeo-answer">Love Palmers Green publishes local business information for Palmers Green and nearby North London, plus town-centre events such as Christmas Tree Lights at The Triangle on Thursday 26 November 2026 at 3:30 PM. To list a business or ask about membership, contact Costas on <a href="tel:+447943198198">07943 198 198</a> or <a href="mailto:costas@lovepalmersgreen.com">costas@lovepalmersgreen.com</a>.</p>
+            <p class="aeo-answer">Love Palmers Green publishes local business information for Palmers Green and nearby North London, plus town-centre events. The Christmas tree is lit at The Triangle after the 26 November 2026 switch-on. To list a business or ask about membership, contact Costas on <a href="tel:+447943198198">07943 198 198</a> or <a href="mailto:costas@lovepalmersgreen.com">costas@lovepalmersgreen.com</a>.</p>
           </article>
         </div>
       </section>
@@ -1504,7 +1628,7 @@
           </article>
           <article>
             <h3>What events are on in Palmers Green?</h3>
-            <p class="aeo-answer">Upcoming community events include Christmas Tree Lights at The Triangle on Thursday 26 November 2026 at 3:30 PM, and a Christmas Stocking Hunt prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. Aksular Restaurant is offering 10% off on switch-on night (drinks and set menus excluded). See <a href="#events">upcoming events</a>.</p>
+            <p class="aeo-answer">The Palmers Green Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026 and the tree is now lit. Watch the <a href="#christmas-2026">switch-on video and photos</a>. Next is the Christmas Stocking Hunt prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. See <a href="#events">upcoming events</a>.</p>
           </article>
         </div>
       </section>

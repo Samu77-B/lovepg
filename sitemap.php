@@ -25,9 +25,19 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
       <image:caption>Love Palmers Green homepage hero — Christmas lights on Aldermans Hill, Palmers Green N13</image:caption>
     </image:image>
     <image:image>
-      <image:loc><?php echo htmlspecialchars($base_url . '/images/christmas2026-poster.jpg', ENT_XML1, 'UTF-8'); ?></image:loc>
-      <image:title>Palmers Green Town Centre Christmas Tree Lights 2026</image:title>
-      <image:caption>Christmas Tree Lights switch-on Thursday 26 November 2026 at The Triangle, organised by Love Palmers Green / GLBA</image:caption>
+      <image:loc><?php echo htmlspecialchars($base_url . '/images/xmas-lights-2026-tree.jpg', ENT_XML1, 'UTF-8'); ?></image:loc>
+      <image:title>Palmers Green Christmas tree lights 2026</image:title>
+      <image:caption>The Palmers Green Christmas tree lit at The Triangle after the 26 November 2026 switch-on</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc><?php echo htmlspecialchars($base_url . '/images/xmas-lights-2026-community.jpg', ENT_XML1, 'UTF-8'); ?></image:loc>
+      <image:title>Palmers Green Christmas Tree Lights switch-on 2026</image:title>
+      <image:caption>Families and local guests at the Palmers Green Christmas Tree Lights switch-on</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc><?php echo htmlspecialchars($base_url . '/images/xmas-lights-2026-elves.jpg', ENT_XML1, 'UTF-8'); ?></image:loc>
+      <image:title>Festive helpers at Palmers Green Christmas Tree Lights 2026</image:title>
+      <image:caption>Festive helpers at the Palmers Green Christmas Tree Lights switch-on</image:caption>
     </image:image>
     <image:image>
       <image:loc><?php echo htmlspecialchars($base_url . '/images/stocking-hunt-2026.png', ENT_XML1, 'UTF-8'); ?></image:loc>
@@ -52,8 +62,8 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
       <image:title>Christmas on Aldermans Hill, Palmers Green</image:title>
     </image:image>
     <image:image>
-      <image:loc><?php echo htmlspecialchars($base_url . '/images/christmas2026-poster.jpg', ENT_XML1, 'UTF-8'); ?></image:loc>
-      <image:title>Palmers Green Town Centre Christmas Tree Lights 2026</image:title>
+      <image:loc><?php echo htmlspecialchars($base_url . '/images/xmas-lights-2026-tree.jpg', ENT_XML1, 'UTF-8'); ?></image:loc>
+      <image:title>Palmers Green Christmas tree lights 2026</image:title>
     </image:image>
     <image:image>
       <image:loc><?php echo htmlspecialchars($base_url . '/images/stocking-hunt-2026.png', ENT_XML1, 'UTF-8'); ?></image:loc>
