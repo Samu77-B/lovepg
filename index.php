@@ -1237,7 +1237,7 @@
 
     .lpg-events-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 22px;
     }
 
@@ -1482,17 +1482,8 @@
 
   <section class="lpg-events-calendar" id="events" aria-labelledby="events-heading">
     <h2 id="events-heading">Upcoming Community Events</h2>
-    <p class="events-intro">The Christmas tree is lit at The Triangle. Next: a family stocking hunt — organised by Love Palmers Green / GLBA — plus festive restaurant offers along Green Lanes.</p>
+    <p class="events-intro">A family stocking hunt — organised by Love Palmers Green / GLBA — plus festive restaurant offers along Green Lanes.</p>
     <div class="lpg-events-grid">
-      <article class="lpg-event-card christmas">
-        <img src="images/xmas-lights-2026-tree.jpg" alt="The Palmers Green Christmas tree lit at The Triangle">
-        <div class="event-body">
-          <div class="event-date">Thursday 26 November 2026</div>
-          <h3>Christmas Tree Lights</h3>
-          <p>The tree is now lit at The Triangle. Watch the switch-on and see photos from the evening.</p>
-          <a class="event-link" href="#christmas-2026">Photos &amp; video</a>
-        </div>
-      </article>
       <article class="lpg-event-card christmas" id="stocking-hunt-2026">
         <a href="images/stocking-hunt-2026.png" target="_blank" rel="noopener noreferrer" aria-label="Open Christmas Stocking Hunt 2026 poster">
           <img src="images/stocking-hunt-2026.png" alt="Palmers Green Town Centre Christmas Stocking Hunt 2026 poster, prize draw Saturday 5 December">
