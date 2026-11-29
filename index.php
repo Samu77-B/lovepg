@@ -660,6 +660,7 @@
       line-height: 0;
       border-radius: 10px;
       overflow: hidden;
+      cursor: zoom-in;
     }
 
     .lights-gallery img {
@@ -667,6 +668,56 @@
       height: 220px;
       object-fit: cover;
       display: block;
+    }
+
+    .lpg-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200000;
+      align-items: center;
+      justify-content: center;
+      padding: 64px 20px 20px;
+      background: rgba(0, 0, 0, 0.92);
+    }
+
+    .lpg-lightbox.is-open {
+      display: flex;
+    }
+
+    .lpg-lightbox img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .lpg-lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 48px;
+      height: 48px;
+      border: 0;
+      border-radius: 50%;
+      background: #fff;
+      color: #111;
+      font-size: 34px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 1;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .lpg-lightbox-close:hover,
+    .lpg-lightbox-close:focus {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    body.lightbox-open {
+      overflow: hidden;
     }
 
     .festive-watch-link {
@@ -1401,13 +1452,13 @@
     </div>
 
     <div class="lights-gallery">
-      <a href="images/xmas-lights-2026-tree.jpg" target="_blank" rel="noopener noreferrer">
+      <a class="js-lightbox" href="images/xmas-lights-2026-tree.jpg">
         <img src="images/xmas-lights-2026-tree.jpg" alt="Crowd at The Triangle as the Palmers Green Christmas tree lights shine">
       </a>
-      <a href="images/xmas-lights-2026-community.jpg" target="_blank" rel="noopener noreferrer">
+      <a class="js-lightbox" href="images/xmas-lights-2026-community.jpg">
         <img src="images/xmas-lights-2026-community.jpg" alt="Families and local guests at the Palmers Green Christmas Tree Lights switch-on">
       </a>
-      <a href="images/xmas-lights-2026-elves.jpg" target="_blank" rel="noopener noreferrer">
+      <a class="js-lightbox" href="images/xmas-lights-2026-elves.jpg">
         <img src="images/xmas-lights-2026-elves.jpg" alt="Festive helpers at the Palmers Green Christmas Tree Lights switch-on">
       </a>
     </div>
@@ -3188,6 +3239,10 @@
   </div>
   <?php include 'footer.php'; ?>
   <!-- Back to Top Button -->
+  <div id="lpg-lightbox" class="lpg-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Photo">
+    <button type="button" id="lpg-lightbox-close" class="lpg-lightbox-close" aria-label="Close photo">&times;</button>
+    <img id="lpg-lightbox-img" alt="">
+  </div>
   <div id="back-to-top" title="Go to top">
     <div class="arrow-up"></div>
     <span>Top</span>
@@ -3364,6 +3419,34 @@
       $('#back-to-top').click(function() {
         $('html, body').animate({scrollTop: 0}, 800);
         return false;
+      });
+
+      var $lightbox = $('#lpg-lightbox');
+      var $lightboxImg = $('#lpg-lightbox-img');
+      function openLightbox(src, alt) {
+        $lightboxImg.attr({ src: src, alt: alt || '' });
+        $lightbox.addClass('is-open').attr('aria-hidden', 'false');
+        $('body').addClass('lightbox-open');
+        $('#lpg-lightbox-close').trigger('focus');
+      }
+      function closeLightbox() {
+        $lightbox.removeClass('is-open').attr('aria-hidden', 'true');
+        $lightboxImg.attr({ src: '', alt: '' });
+        $('body').removeClass('lightbox-open');
+      }
+      $(document).on('click', '.js-lightbox', function(e) {
+        e.preventDefault();
+        openLightbox(this.href, $(this).find('img').attr('alt'));
+      });
+      $('#lpg-lightbox-close').on('click', function(e) {
+        e.stopPropagation();
+        closeLightbox();
+      });
+      $lightbox.on('click', function(e) {
+        if (e.target === this) closeLightbox();
+      });
+      $(document).on('keydown', function(e) {
+        if (e.key === 'Escape' && $lightbox.hasClass('is-open')) closeLightbox();
       });
     });
   </script>
