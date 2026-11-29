@@ -1397,7 +1397,7 @@
     </div>
 
     <div class="lights-video">
-      <iframe src="https://www.youtube-nocookie.com/embed/dInjnIB-Sz8" title="Palmers Green Christmas Tree Lights switch-on 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/dInjnIB-Sz8" title="Palmers Green Christmas Tree Lights switch-on 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
 
     <div class="lights-gallery">
