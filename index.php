@@ -951,7 +951,6 @@
 
     #christmas-2026,
     #events,
-    #christmas-carols,
     #christmas-sponsors,
     #about-palmers-green,
     #local-faq,
@@ -1049,42 +1048,6 @@
       min-width: 0;
     }
 
-    #christmas-carols {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      min-height: 340px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 28px 32px 26px;
-      background: #1a1210;
-      border-color: #c9a06a;
-    }
-
-    #christmas-carols .carol-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 42%;
-      z-index: 0;
-    }
-
-    #christmas-carols::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(20,12,10,0.08) 0%, rgba(20,12,10,0.2) 45%, rgba(12,8,6,0.78) 100%);
-      z-index: 1;
-    }
-
-    #christmas-carols > *:not(.carol-bg) {
-      position: relative;
-      z-index: 2;
-    }
-
     #christmas-sponsors {
       padding: 22px 24px 20px;
     }
@@ -1094,21 +1057,6 @@
       font-size: 1.45em;
       margin: 0 0 10px 0;
       font-weight: 800;
-    }
-
-    #christmas-carols h3 {
-      font-size: 1.7em;
-      color: #fff;
-      text-shadow: 0 1px 8px rgba(0,0,0,0.45);
-    }
-
-    #christmas-carols p {
-      color: #f3f0ea;
-      text-shadow: 0 1px 6px rgba(0,0,0,0.4);
-    }
-
-    #christmas-carols a {
-      color: #ffe7b0;
     }
 
     #christmas-sponsors h3 {
@@ -1355,12 +1303,6 @@
       .lpg-events-grid {
         grid-template-columns: 1fr;
       }
-      #christmas-carols {
-        padding: 24px 18px 20px;
-      }
-      #christmas-carols h3 {
-        font-size: 1.4em;
-      }
       #christmas-sponsors .subevent-visual,
       .sponsor-logos {
         flex-direction: column;
@@ -1395,13 +1337,34 @@
     }
     .hero-parallax-inner .hero-banner-image {
       position: absolute;
-      top: 0;
       left: 0;
-      width: 100%;
-      height: 140%;
+      right: auto;
+      top: auto;
+      bottom: 0;
+      width: 110%;
+      height: 110%;
       min-height: 100%;
       object-fit: cover;
-      object-position: center;
+      object-position: left bottom;
+      transform-origin: 0% 100%;
+      animation: hero-drift 36s ease-in-out infinite;
+      will-change: transform;
+    }
+    @keyframes hero-drift {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      50% {
+        transform: translate3d(-5%, 0, 0) scale(1.04);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-parallax-inner .hero-banner-image {
+        animation: none;
+        width: 100%;
+        height: 140%;
+        object-position: center bottom;
+      }
     }
   </style>
 
@@ -1411,7 +1374,7 @@
   <div class="hero cc-store-home-wrap" style="background-color: #ffffff; width: 100vw; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; max-width: 100%; overflow: hidden;">
     <div id="hero-intro" class="intro-header hero-parallax-wrap" style="background-color: #ffffff; background-image: none; width: 100vw; height: 50vh; padding-left: 0; padding-right: 0; margin-left: 0; margin-right: 0; position: relative; overflow: hidden;">
       <div class="hero-parallax-inner">
-        <img src="images/LPG-Xmas2025-PillerBox.jpg" alt="Christmas lights on Aldermans Hill, Palmers Green, with a snow-covered Christmas tree and shop fronts" class="hero-banner-image" style="width: 100%; height: 100%; object-fit: cover; object-position: center bottom;">
+        <img src="images/LPG-Xmas2025-PillerBox.jpg" alt="Christmas lights on Aldermans Hill, Palmers Green, with a snow-covered Christmas tree and shop fronts" class="hero-banner-image">
       </div>
     </div>
   </div>
@@ -1450,12 +1413,6 @@
     </div>
 
     <div class="halloween-subevents">
-      <article class="halloween-subevent" id="christmas-carols">
-        <img class="carol-bg" src="images/adorned-gospel-choir.jpg" alt="Adorned Community Gospel Choir">
-        <h3>Christmas Carol Singing</h3>
-        <p><strong>At the switch-on</strong></p>
-        <p>Carol singing at The Triangle by <a href="https://adornedgospelchoir.com/" target="_blank" rel="noopener noreferrer">Adorned Community Gospel Choir</a> and St Monica’s School Choir.</p>
-      </article>
       <article class="halloween-subevent" id="christmas-sponsors">
         <h3>With thanks to our 2026 sponsors</h3>
         <div class="subevent-visual">
