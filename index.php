@@ -1001,6 +1001,7 @@
     }
 
     #christmas-2026,
+    #betting-shop-objection,
     #events,
     #christmas-sponsors,
     #about-palmers-green,
@@ -1417,6 +1418,116 @@
         object-position: center bottom;
       }
     }
+
+    .lpg-campaign {
+      max-width: 1200px;
+      margin: 28px auto 20px auto;
+      padding: 32px 32px 28px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+      border-top: 6px solid #c41e3a;
+    }
+
+    .lpg-campaign-inner {
+      display: grid;
+      grid-template-columns: minmax(220px, 340px) 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .lpg-campaign-poster {
+      display: block;
+      line-height: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+      cursor: zoom-in;
+    }
+
+    .lpg-campaign-poster img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .lpg-campaign-copy h2 {
+      color: #2c5530;
+      font-size: 1.85em;
+      line-height: 1.2;
+      margin: 0 0 12px 0;
+      font-weight: 800;
+    }
+
+    .lpg-campaign-copy > p {
+      color: #444;
+      font-size: 1.08em;
+      line-height: 1.55;
+      margin: 0 0 18px 0;
+    }
+
+    .lpg-campaign-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 0 0 16px 0;
+    }
+
+    .lpg-campaign-action {
+      background: #f7f7f7;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      padding: 16px 16px 14px;
+    }
+
+    .lpg-campaign-action h3 {
+      color: #111;
+      font-size: 1.05em;
+      margin: 0 0 6px 0;
+      font-weight: 800;
+    }
+
+    .lpg-campaign-action p {
+      color: #555;
+      font-size: 0.95em;
+      margin: 0 0 12px 0;
+      line-height: 1.4;
+    }
+
+    .lpg-campaign-action a {
+      display: inline-block;
+      padding: 10px 14px;
+      background: linear-gradient(to bottom, #c41e3a, #9b1730);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.95em;
+    }
+
+    .lpg-campaign-email {
+      margin: 0 !important;
+      font-size: 1em !important;
+    }
+
+    .lpg-campaign-email a {
+      color: #2c5530;
+      font-weight: 700;
+    }
+
+    @media (max-width: 900px) {
+      .lpg-campaign {
+        margin: 20px 15px;
+        padding: 22px 18px;
+      }
+      .lpg-campaign-inner,
+      .lpg-campaign-actions {
+        grid-template-columns: 1fr;
+      }
+      .lpg-campaign-copy h2 {
+        font-size: 1.5em;
+      }
+    }
   </style>
 
 </head>
@@ -1429,6 +1540,32 @@
       </div>
     </div>
   </div>
+
+  <section class="lpg-campaign" id="betting-shop-objection" aria-labelledby="campaign-title">
+    <div class="lpg-campaign-inner">
+      <a class="js-lightbox lpg-campaign-poster" href="images/betting-shop-objection-2026.png">
+        <img src="images/betting-shop-objection-2026.png" alt="Love Palmers Green campaign poster: our high street deserves better shops, not another betting shop, at the former Poundland, 341 to 343 Green Lanes">
+      </a>
+      <div class="lpg-campaign-copy">
+        <span class="halloween-sponsor">Have your say</span>
+        <h2 id="campaign-title">Our high street deserves better shops — not another betting shop</h2>
+        <p>Former Poundland, 341–343 Green Lanes. Please submit two separate objections to Enfield Council.</p>
+        <div class="lpg-campaign-actions">
+          <article class="lpg-campaign-action">
+            <h3>Planning objection</h3>
+            <p>26/04767/FUL<br>Closes 18 December 2026</p>
+            <a href="https://planningandbuildingcontrol.enfield.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&amp;keyVal=TOEFAZJNMMM00" target="_blank" rel="noopener noreferrer">Submit planning objection</a>
+          </article>
+          <article class="lpg-campaign-action">
+            <h3>Signage objection</h3>
+            <p>26/04768/ADV<br>Closes 25 December 2026</p>
+            <a href="https://planningandbuildingcontrol.enfield.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&amp;keyVal=TOEFB3JNMMN00" target="_blank" rel="noopener noreferrer">Submit signage objection</a>
+          </article>
+        </div>
+        <p class="lpg-campaign-email">Or email <a href="mailto:planning.support@enfield.gov.uk">planning.support@enfield.gov.uk</a></p>
+      </div>
+    </div>
+  </section>
 
   <!-- Christmas Tree Lights 2026 featured event -->
   <section class="festive-featured-story christmas" id="christmas-2026" aria-labelledby="christmas-title">
