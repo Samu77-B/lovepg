@@ -1420,112 +1420,140 @@
     }
 
     .lpg-campaign {
-      max-width: 1200px;
-      margin: 28px auto 20px auto;
-      padding: 32px 32px 28px;
+      max-width: 820px;
+      margin: 28px auto 24px auto;
+      padding: 36px 40px 32px;
       background: #fff;
-      border-radius: 16px;
+      border-radius: 4px;
       box-shadow: 0 8px 30px rgba(0,0,0,0.12);
-      border-top: 6px solid #c41e3a;
+      text-align: center;
     }
 
-    .lpg-campaign-inner {
-      display: grid;
-      grid-template-columns: minmax(220px, 340px) 1fr;
-      gap: 32px;
-      align-items: start;
+    .lpg-campaign-brand {
+      margin: 0 0 4px 0;
+      font-size: 1.55em;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1;
     }
 
-    .lpg-campaign-poster {
-      display: block;
-      line-height: 0;
-      border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.12);
-      cursor: zoom-in;
+    .lpg-campaign-brand .love { color: #c41e3a; }
+    .lpg-campaign-brand .palmers { color: #111; }
+    .lpg-campaign-brand .green { color: #2c5530; }
+    .lpg-campaign-brand .dotcom {
+      color: #111;
+      font-size: 0.55em;
+      letter-spacing: 0;
+      vertical-align: super;
     }
 
-    .lpg-campaign-poster img {
-      width: 100%;
-      height: auto;
-      display: block;
+    .lpg-campaign-tag {
+      margin: 0 0 22px 0;
+      color: #333;
+      font-size: 0.78em;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
     }
 
-    .lpg-campaign-copy h2 {
-      color: #2c5530;
-      font-size: 1.85em;
-      line-height: 1.2;
-      margin: 0 0 12px 0;
+    .lpg-campaign h2 {
+      margin: 0 0 14px 0;
+      color: #111;
+      font-size: clamp(1.8em, 5vw, 3.05em);
+      font-weight: 800;
+      line-height: 0.95;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+    }
+
+    .lpg-campaign h2 .red {
+      color: #c41e3a;
+    }
+
+    .lpg-campaign-place {
+      margin: 0 0 22px 0;
+      color: #111;
+      font-size: 1.15em;
       font-weight: 800;
     }
 
-    .lpg-campaign-copy > p {
-      color: #444;
-      font-size: 1.08em;
-      line-height: 1.55;
-      margin: 0 0 18px 0;
+    .lpg-campaign-submit {
+      margin: 0 0 16px 0;
+      color: #111;
+      font-size: 1.05em;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
     }
 
     .lpg-campaign-actions {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin: 0 0 16px 0;
+      gap: 16px;
+      margin: 0 0 20px 0;
+      text-align: center;
     }
 
     .lpg-campaign-action {
-      background: #f7f7f7;
-      border: 1px solid #e5e5e5;
-      border-radius: 10px;
-      padding: 16px 16px 14px;
+      border: 2px solid #111;
+      padding: 16px 14px 18px;
     }
 
     .lpg-campaign-action h3 {
+      margin: 0 0 4px 0;
       color: #111;
       font-size: 1.05em;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .lpg-campaign-action .ref {
       margin: 0 0 6px 0;
+      color: #111;
+      font-size: 1.25em;
       font-weight: 800;
     }
 
-    .lpg-campaign-action p {
-      color: #555;
+    .lpg-campaign-action .closes {
+      margin: 0 0 14px 0;
+      color: #c41e3a;
       font-size: 0.95em;
-      margin: 0 0 12px 0;
-      line-height: 1.4;
+      font-weight: 700;
     }
 
     .lpg-campaign-action a {
       display: inline-block;
       padding: 10px 14px;
-      background: linear-gradient(to bottom, #c41e3a, #9b1730);
+      background: #c41e3a;
       color: #fff;
       text-decoration: none;
-      border-radius: 4px;
       font-weight: 700;
       font-size: 0.95em;
     }
 
     .lpg-campaign-email {
-      margin: 0 !important;
-      font-size: 1em !important;
+      margin: 0;
+      color: #111;
+      font-size: 1em;
+      font-weight: 600;
     }
 
     .lpg-campaign-email a {
       color: #2c5530;
-      font-weight: 700;
+      font-weight: 800;
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 700px) {
       .lpg-campaign {
         margin: 20px 15px;
-        padding: 22px 18px;
+        padding: 24px 16px 22px;
       }
-      .lpg-campaign-inner,
       .lpg-campaign-actions {
         grid-template-columns: 1fr;
       }
-      .lpg-campaign-copy h2 {
-        font-size: 1.5em;
+      .lpg-campaign-brand {
+        font-size: 1.2em;
       }
     }
   </style>
@@ -1542,29 +1570,26 @@
   </div>
 
   <section class="lpg-campaign" id="betting-shop-objection" aria-labelledby="campaign-title">
-    <div class="lpg-campaign-inner">
-      <a class="js-lightbox lpg-campaign-poster" href="images/betting-shop-objection-2026.png">
-        <img src="images/betting-shop-objection-2026.png" alt="Love Palmers Green campaign poster: our high street deserves better shops, not another betting shop, at the former Poundland, 341 to 343 Green Lanes">
-      </a>
-      <div class="lpg-campaign-copy">
-        <span class="halloween-sponsor">Have your say</span>
-        <h2 id="campaign-title">Our high street deserves better shops — not another betting shop</h2>
-        <p>Former Poundland, 341–343 Green Lanes. Please submit two separate objections to Enfield Council.</p>
-        <div class="lpg-campaign-actions">
-          <article class="lpg-campaign-action">
-            <h3>Planning objection</h3>
-            <p>26/04767/FUL<br>Closes 18 December 2026</p>
-            <a href="https://planningandbuildingcontrol.enfield.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&amp;keyVal=TOEFAZJNMMM00" target="_blank" rel="noopener noreferrer">Submit planning objection</a>
-          </article>
-          <article class="lpg-campaign-action">
-            <h3>Signage objection</h3>
-            <p>26/04768/ADV<br>Closes 25 December 2026</p>
-            <a href="https://planningandbuildingcontrol.enfield.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&amp;keyVal=TOEFB3JNMMN00" target="_blank" rel="noopener noreferrer">Submit signage objection</a>
-          </article>
-        </div>
-        <p class="lpg-campaign-email">Or email <a href="mailto:planning.support@enfield.gov.uk">planning.support@enfield.gov.uk</a></p>
-      </div>
+    <p class="lpg-campaign-brand"><span class="love">LOVE</span><span class="palmers">PALMERS</span><span class="green">GREEN</span><span class="dotcom">.com</span></p>
+    <p class="lpg-campaign-tag">Green Lanes Business Association • Est. 1992</p>
+    <h2 id="campaign-title">Our high street deserves better shops<br><span class="red">not another betting shop</span></h2>
+    <p class="lpg-campaign-place">Former Poundland • 341–343 Green Lanes</p>
+    <p class="lpg-campaign-submit">Submit two separate objections</p>
+    <div class="lpg-campaign-actions">
+      <article class="lpg-campaign-action">
+        <h3>Planning objection</h3>
+        <p class="ref">26/04767/FUL</p>
+        <p class="closes">Closing date: 18 December 2026</p>
+        <a href="https://planningandbuildingcontrol.enfield.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&amp;keyVal=TOEFAZJNMMM00" target="_blank" rel="noopener noreferrer">Submit planning objection</a>
+      </article>
+      <article class="lpg-campaign-action">
+        <h3>Signage objection</h3>
+        <p class="ref">26/04768/ADV</p>
+        <p class="closes">Closing date: 25 December 2026</p>
+        <a href="https://planningandbuildingcontrol.enfield.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&amp;keyVal=TOEFB3JNMMN00" target="_blank" rel="noopener noreferrer">Submit signage objection</a>
+      </article>
     </div>
+    <p class="lpg-campaign-email">Or email <a href="mailto:planning.support@enfield.gov.uk">planning.support@enfield.gov.uk</a></p>
   </section>
 
   <!-- Christmas Tree Lights 2026 featured event -->
