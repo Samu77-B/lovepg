@@ -45,9 +45,9 @@
   <script src="https://kit.fontawesome.com/0e30feabdc.js" crossorigin="anonymous"></script>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="css/stories-display.css" rel="stylesheet" type="text/css">
-  <link href="css/header-styles.css" rel="stylesheet" type="text/css">
+  <link href="css/header-styles.css?v=20261230b" rel="stylesheet" type="text/css">
   <link href="css/wider-layout.css" rel="stylesheet" type="text/css">
-  <link href="css/news-layout.css" rel="stylesheet" type="text/css">
+  <link href="css/news-layout.css?v=20261230b" rel="stylesheet" type="text/css">
   <script src="js/dynamic-adaptation.js" defer></script>
 </head>
 <body class="inner-page">

@@ -17,6 +17,21 @@ body.inner-page {
   font-family: "Open Sans", Arial, sans-serif;
   hyphens: manual;
   -webkit-hyphens: manual;
+  padding-top: 108px !important;
+}
+
+@media (max-width: 768px) {
+  body.home-page,
+  body.inner-page {
+    padding-top: 96px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  body.home-page,
+  body.inner-page {
+    padding-top: 88px !important;
+  }
 }
 
 body.home-page h1,

@@ -169,11 +169,11 @@
     </a>
 
     <nav class="header-nav" aria-label="Primary">
-      <a href="index.php#events">events</a>
-      <a href="index.php#business-directory">directory</a>
-      <a href="history.php">history</a>
-      <a href="our-vision.php">vision</a>
-      <a href="index.php#contact">contact</a>
+      <a href="index.php#events">Events</a>
+      <a href="index.php#business-directory">Directory</a>
+      <a href="history.php">History</a>
+      <a href="our-vision.php">Vision</a>
+      <a href="index.php#contact">Contact</a>
     </nav>
     
     <!-- Hamburger - Right -->

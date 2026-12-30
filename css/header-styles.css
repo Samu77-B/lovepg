@@ -59,7 +59,7 @@
   font-size: 0.92rem !important;
   font-weight: 600 !important;
   letter-spacing: 0.02em !important;
-  text-transform: lowercase !important;
+  text-transform: none !important;
 }
 
 #main-header.site-header .header-nav a:hover,
@@ -186,7 +186,7 @@ body {
 /* Home page: header clearance while the hero image is hidden for the news layout */
 body.home-page,
 body.inner-page {
-  padding-top: 84px !important;
+  padding-top: 108px !important;
   margin-top: 0 !important;
 }
 
@@ -219,7 +219,7 @@ body.inner-page {
 
   body.home-page,
   body.inner-page {
-    padding-top: 72px !important;
+    padding-top: 96px !important;
   }
 }
 
@@ -251,6 +251,6 @@ body.inner-page {
 
   body.home-page,
   body.inner-page {
-    padding-top: 64px !important;
+    padding-top: 88px !important;
   }
 }
