@@ -1679,7 +1679,7 @@
 
   <section class="lpg-events-calendar" id="events" aria-labelledby="events-heading">
     <div class="lpg-section-head">
-      <h2 id="events-heading">Community <span class="accent">events</span>.</h2>
+      <h2 id="events-heading">Community <span class="accent">events</span></h2>
       <p class="events-intro">The Christmas Stocking Hunt has finished. Thank you to everyone who took part, and to the shops along Green&nbsp;Lanes.</p>
     </div>
     <div class="lpg-events-grid">
