@@ -36,9 +36,9 @@
 #main-header .header-nav {
   display: flex !important;
   align-items: center !important;
-  gap: 22px !important;
+  gap: 18px !important;
   margin-left: auto !important;
-  margin-right: 18px !important;
+  margin-right: 0 !important;
   order: 2 !important;
 }
 #main-header .header-nav a {
@@ -159,6 +159,12 @@
     width: 24px !important;
   }
 }
+@media (min-width: 901px) {
+  #main-header .hamburger-btn,
+  #main-header .mobile-menu {
+    display: none !important;
+  }
+}
 </style>
 
 <header id="main-header" class="site-header">
@@ -169,9 +175,11 @@
     </a>
 
     <nav class="header-nav" aria-label="Primary">
+      <a href="index.php">Home</a>
       <a href="index.php#events">Events</a>
       <a href="index.php#business-directory">Directory</a>
       <a href="history.php">History</a>
+      <a href="the-commitee.php">Committee</a>
       <a href="our-vision.php">Vision</a>
       <a href="index.php#contact">Contact</a>
     </nav>

@@ -34,6 +34,40 @@ body.inner-page {
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+#home-intro,
+#events,
+#business-directory,
+#contact {
+  scroll-margin-top: 120px;
+}
+
+html.lpg-motion .lpg-reveal.is-visible {
+  animation: lpg-rise 0.45s ease;
+}
+
+@keyframes lpg-rise {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  html.lpg-motion .lpg-reveal.is-visible {
+    animation: none;
+  }
+}
+
 body.home-page h1,
 body.home-page h2,
 body.home-page h3,

@@ -46,9 +46,9 @@
 #main-header.site-header .header-nav {
   display: flex !important;
   align-items: center !important;
-  gap: 22px !important;
+  gap: 18px !important;
   margin-left: auto !important;
-  margin-right: 18px !important;
+  margin-right: 0 !important;
   order: 2 !important;
 }
 
@@ -252,5 +252,12 @@ body.inner-page {
   body.home-page,
   body.inner-page {
     padding-top: 88px !important;
+  }
+}
+
+@media (min-width: 901px) {
+  #main-header.site-header .hamburger-btn,
+  #main-header.site-header .mobile-menu {
+    display: none !important;
   }
 }
