@@ -1,5 +1,5 @@
 <!DOCTYPE html><!--  Last Published: Sun May 04 2025 23:45:14 GMT+0000 (Coordinated Universal Time)  -->
-<html data-wf-page="67f01a4044bdf3418dd536ab" data-wf-site="67f01a4044bdf3418dd536a4">
+<html lang="en" data-wf-page="67f01a4044bdf3418dd536ab" data-wf-site="67f01a4044bdf3418dd536a4">
 <head>
   <meta charset="utf-8">
   <title>Cookie Policy | Love Palmers Green</title>
@@ -25,47 +25,49 @@
       } catch (e) {}
     })();
   </script>
-  <link href="../css/normalize.css" rel="stylesheet" type="text/css">
-  <link href="../css/components.css" rel="stylesheet" type="text/css">
-  <link href="../css/lovepg.css" rel="stylesheet" type="text/css">
-  <link href="../css/custom-fix.css" rel="stylesheet" type="text/css">
-  <link href="../css/link-cards.css" rel="stylesheet" type="text/css">
-  <link href="../css/fix-padding.css" rel="stylesheet" type="text/css">
-  <link href="../css/edge-to-edge-fix.css" rel="stylesheet" type="text/css">
-  <link href="../css/header-footer-padding.css" rel="stylesheet" type="text/css">
-  <link href="../css/home-menu-fix.css" rel="stylesheet" type="text/css">
-  <link href="../css/hamburger-only.css" rel="stylesheet" type="text/css">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/components.css" rel="stylesheet" type="text/css">
+  <link href="css/lovepg.css" rel="stylesheet" type="text/css">
+  <link href="css/custom-fix.css" rel="stylesheet" type="text/css">
+  <link href="css/link-cards.css" rel="stylesheet" type="text/css">
+  <link href="css/fix-padding.css" rel="stylesheet" type="text/css">
+  <link href="css/edge-to-edge-fix.css" rel="stylesheet" type="text/css">
+  <link href="css/header-footer-padding.css" rel="stylesheet" type="text/css">
+  <link href="css/home-menu-fix.css" rel="stylesheet" type="text/css">
+  <link href="css/hamburger-only.css" rel="stylesheet" type="text/css">
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
   <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
   <script type="text/javascript">WebFont.load({  google: {    families: ["Open Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic"]  }});</script>
   <script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
-  <link href="../images/favicon.png" rel="shortcut icon" type="image/x-icon">
-  <link href="../images/webclip.png" rel="apple-touch-icon">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <link href="images/webclip.png" rel="apple-touch-icon">
   <script src="https://kit.fontawesome.com/0e30feabdc.js" crossorigin="anonymous"></script>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="../css/stories-display.css" rel="stylesheet" type="text/css">
-  <link href="../css/header-styles.css" rel="stylesheet" type="text/css">
-  <link href="../css/wider-layout.css" rel="stylesheet" type="text/css">
-  <script src="../js/dynamic-adaptation.js" defer></script>
+  <link href="css/stories-display.css" rel="stylesheet" type="text/css">
+  <link href="css/header-styles.css" rel="stylesheet" type="text/css">
+  <link href="css/wider-layout.css" rel="stylesheet" type="text/css">
+  <link href="css/news-layout.css" rel="stylesheet" type="text/css">
+  <script src="js/dynamic-adaptation.js" defer></script>
 </head>
-<body class="body" style="background-color: #ffffff;">
+<body class="inner-page">
   <?php include 'header.php'; ?>
   
-  <div style="max-width: 900px; margin: 40px auto; padding: 32px; background: #fff; border-radius: 10px; box-shadow: 0 4px 24px rgba(0,0,0,0.07);">
-    <h1 style="font-size: 2em; margin-bottom: 20px; color: #8bc34a;">Cookie Consent</h1>
+  <main class="inner-wrap">
+    <p class="lpg-kicker">Love Palmers Green</p>
+    <h1>Cookie <span>policy</span></h1>
     
-    <div style="color: #444; line-height: 1.7;">
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">1. Introduction</h2>
+    <div class="legal-copy">
+      <h2>1. Introduction</h2>
       <p>Love Palmers Green ("we" or "us") uses cookies to improve your experience on our Website. This Cookie Consent ("Consent") explains how we use cookies and how you can manage them.</p>
 
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">2. What Are Cookies?</h2>
+      <h2>2. What Are Cookies?</h2>
       <ul style="margin-left: 20px; margin-bottom: 15px;">
         <li>Cookies are small text files stored on your device when you visit our Website.</li>
         <li>Cookies help us remember your preferences and provide a better experience.</li>
       </ul>
 
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">3. What Cookies Do We Use?</h2>
+      <h2>3. What Cookies Do We Use?</h2>
       <p>We use the following types of cookies:</p>
       <ul style="margin-left: 20px; margin-bottom: 15px;">
         <li><strong>Essential cookies:</strong> These cookies are necessary for our Website to function.</li>
@@ -73,7 +75,7 @@
         <li><strong>Targeting cookies:</strong> These cookies help us provide you with personalized content.</li>
       </ul>
 
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">4. How Do I Manage Cookies?</h2>
+      <h2>4. How Do I Manage Cookies?</h2>
       <ul style="margin-left: 20px; margin-bottom: 15px;">
         <li>You can manage cookies by:
           <ul style="margin-left: 20px; margin-top: 10px;">
@@ -85,25 +87,25 @@
         <li>Please note that blocking or deleting cookies may affect your experience on our Website.</li>
       </ul>
 
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">5. Changes to this Consent</h2>
+      <h2>5. Changes to this Consent</h2>
       <ul style="margin-left: 20px; margin-bottom: 15px;">
         <li>We may change this Consent at any time without notice.</li>
         <li>Your continued use of our Website will be deemed acceptance of the new Consent.</li>
       </ul>
 
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">6. Contact Us</h2>
-      <p>If you have any questions or concerns about this Consent, please contact us at <a href="mailto:contact@lovepalmersgreen.com" style="color: #8bc34a;">contact@lovepalmersgreen.com</a>.</p>
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions or concerns about this Consent, please contact us at <a href="mailto:contact@lovepalmersgreen.com">contact@lovepalmersgreen.com</a>.</p>
 
-      <h2 style="font-size: 1.5em; margin: 30px 0 15px 0; color: #333;">7. Acceptance</h2>
+      <h2>7. Acceptance</h2>
       <p>By accessing or using our Website, you acknowledge that you have read, understood, and agree to this Consent.</p>
     </div>
-  </div>
+  </main>
   
   <?php include 'footer.php'; ?>
   
   <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=67f01a4044bdf3418dd536a4" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
-  <script src="../js/lovepg.js" type="text/javascript"></script>
-  <script src="../js/main.js" type="text/javascript"></script>
+  <script src="js/lovepg.js" type="text/javascript"></script>
+  <script src="js/main.js" type="text/javascript"></script>
   
   <script>
     $(document).ready(function() {

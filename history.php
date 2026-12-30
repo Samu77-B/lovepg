@@ -51,6 +51,7 @@
   <link href="css/stories-display.css" rel="stylesheet" type="text/css">
   <link href="css/header-styles.css" rel="stylesheet" type="text/css">
   <link href="css/wider-layout.css" rel="stylesheet" type="text/css">
+  <link href="css/news-layout.css" rel="stylesheet" type="text/css">
   <script src="js/dynamic-adaptation.js" defer></script>
   
   <!-- Mobile padding for Stories and News section -->
@@ -86,47 +87,26 @@
     </style>
 
 </head>
-<body style="background: #f7f7f7; margin: 0; padding: 0; min-height: 100vh;">
+<body class="inner-page">
     <?php include('header.php'); ?>
-    <div style="max-width: 1000px; margin: 32px auto 0 auto; padding: 0 16px;">
-      <div style="background: #8bc34a; color: #fff; border-radius: 0; padding: 18px 0 14px 0; text-align: center; font-size: 2.2em; font-weight: 600; letter-spacing: -1px; margin-bottom: 16px;">Palmers Green a History Pictures</div>
-      <p style="color: #444; font-size: 1.08em; line-height: 1.6; margin: 0 0 32px 0; text-align: center;">Historic photographs of Palmers Green, North London N13 — the Green Lanes shopping area and local community, shared by Love Palmers Green / Green Lanes Business Association.</p>
-      <div style="display: flex; flex-direction: column; gap: 36px;">
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-25-p-1080-p-500.png" alt="History Image 1" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-20-p-1080.png" alt="History Image 2" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-42-p-1080.png" alt="History Image 3" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-37-p-1080.png" alt="History Image 4" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-31-p-1080.png" alt="History Image 5" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-28-p-800.png" alt="History Image 6" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-21-p-1080.png" alt="History Image 7" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-14-p-1080.png" alt="History Image 8" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-30-p-800.png" alt="History Image 9" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-25-p-1080.png" alt="History Image 10" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
-        <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 18px 18px 8px 18px; display: flex; flex-direction: column; align-items: center;">
-          <img src="images/history/Layer-6-p-800.png" alt="History Image 11" style="width: 100%; max-width: 900px; border-radius: 8px; margin-bottom: 8px; object-fit: cover;">
-        </div>
+    <main class="inner-wrap">
+      <p class="lpg-kicker">Palmers Green</p>
+      <h1>History <span>pictures</span></h1>
+      <p class="section-intro">Historic photographs of Palmers Green, North London N13 — the Green Lanes shopping area and local community, shared by Love Palmers Green / Green Lanes Business Association.</p>
+      <div class="history-list">
+        <img src="images/history/Layer-25-p-1080-p-500.png" alt="Historic photograph of Palmers Green 1">
+        <img src="images/history/Layer-20-p-1080.png" alt="Historic photograph of Palmers Green 2">
+        <img src="images/history/Layer-42-p-1080.png" alt="Historic photograph of Palmers Green 3">
+        <img src="images/history/Layer-37-p-1080.png" alt="Historic photograph of Palmers Green 4">
+        <img src="images/history/Layer-31-p-1080.png" alt="Historic photograph of Palmers Green 5">
+        <img src="images/history/Layer-28-p-800.png" alt="Historic photograph of Palmers Green 6">
+        <img src="images/history/Layer-21-p-1080.png" alt="Historic photograph of Palmers Green 7">
+        <img src="images/history/Layer-14-p-1080.png" alt="Historic photograph of Palmers Green 8">
+        <img src="images/history/Layer-30-p-800.png" alt="Historic photograph of Palmers Green 9">
+        <img src="images/history/Layer-25-p-1080.png" alt="Historic photograph of Palmers Green 10">
+        <img src="images/history/Layer-6-p-800.png" alt="Historic photograph of Palmers Green 11">
       </div>
-    </div>
+    </main>
 
   <?php include 'footer.php'; ?>
 

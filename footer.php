@@ -6,7 +6,7 @@ $pathPrefix = '';
 <footer style="background: #1a1a1a; color: #ffffff; padding: 60px 0 0 0;">
   <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
     <!-- Main Footer Content -->
-    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-bottom: 40px;">
+    <div class="footer-main-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-bottom: 40px;">
       
       <!-- Company Information -->
       <div>
@@ -54,21 +54,21 @@ $pathPrefix = '';
       </div>
       
       <!-- Contact Form (replacing Newsletter Subscription) -->
-      <div>
+      <div class="footer-form-column">
         <h3 style="font-size: 1.5em; font-weight: 700; margin-bottom: 20px; color: #ffffff;">Contact us</h3>
         <p style="color: #b0b0b0; line-height: 1.6; margin-bottom: 20px;">Feel free to contact us with your questions about Palmers Green business, ideas or suggestions.</p>
         <!-- Plain HTML form – submits directly to Formspree (no AJAX). Works reliably when site is live. -->
         <div id="footer-form-wrapper">
-          <form id="footer-contact-form" style="background: transparent; border-radius: 10px; padding: 24px 16px; box-shadow: none; display: flex; flex-direction: column; gap: 14px;" method="POST" action="https://formspree.io/f/mreallvr">
+          <form id="footer-contact-form" method="POST" action="https://formspree.io/f/mreallvr">
             <input type="hidden" name="_next" id="footer-form-next" value="">
-            <div style="display: flex; gap: 10px;">
-              <input type="text" name="first_name" placeholder="First" required style="flex: 1; padding: 10px; border: 1px solid #bbb; border-radius: 5px; font-size: 1em; background: transparent; color: #fff;::placeholder{color:#ccc;}">
-              <input type="text" name="last_name" placeholder="Last" required style="flex: 1; padding: 10px; border: 1px solid #bbb; border-radius: 5px; font-size: 1em; background: transparent; color: #fff;::placeholder{color:#ccc;}">
+            <div class="footer-form-names">
+              <input type="text" name="first_name" placeholder="First" required>
+              <input type="text" name="last_name" placeholder="Last" required>
             </div>
-            <input type="email" name="email" placeholder="Email" required style="padding: 10px; border: 1px solid #bbb; border-radius: 5px; font-size: 1em; background: transparent; color: #fff;::placeholder{color:#ccc;}">
-            <input type="text" name="subject" placeholder="Subject" required style="padding: 10px; border: 1px solid #bbb; border-radius: 5px; font-size: 1em; background: transparent; color: #fff;::placeholder{color:#ccc;}">
-            <textarea name="message" placeholder="Your message" required style="padding: 10px; border: 1px solid #bbb; border-radius: 5px; font-size: 1em; min-height: 60px; background: transparent; color: #fff;::placeholder{color:#ccc;}"></textarea>
-            <button type="submit" style="background: #8bc34a; color: #fff; border: none; border-radius: 5px; padding: 10px 0; font-size: 1em; font-weight: 600; cursor: pointer; margin-top: 8px;">Submit</button>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" placeholder="Your message" required></textarea>
+            <button type="submit">Submit</button>
           </form>
           <div id="footer-form-thanks" style="display: none; padding: 24px 16px; border-radius: 10px; background: #4caf50; color: #fff; font-size: 1.1em;">Thank you for your message. We'll be in touch soon.</div>
         </div>
@@ -118,16 +118,25 @@ $pathPrefix = '';
 
 <!-- Footer Responsive Styles -->
 <style>
+  .footer-form-column {
+    grid-column: 1 / -1;
+    max-width: 520px;
+  }
+
   @media (max-width: 991px) {
-    footer div[style*='grid-template-columns'] {
-      grid-template-columns: repeat(2, 1fr) !important;
+    footer .footer-main-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
       gap: 30px !important;
     }
   }
   @media (max-width: 600px) {
-    footer div[style*='grid-template-columns'] {
+    footer .footer-main-grid {
       grid-template-columns: 1fr !important;
       gap: 20px !important;
+    }
+
+    .footer-form-column {
+      max-width: none;
     }
     footer div[style*='justify-content: space-between'] {
       flex-direction: column !important;
@@ -138,9 +147,12 @@ $pathPrefix = '';
     footer p,
     footer ul,
     footer li,
-    footer input,
-    footer button {
+    footer input {
       text-align: left !important;
+    }
+
+    footer button[type='submit'] {
+      text-align: center !important;
     }
     footer .fab,
     footer .fas {
@@ -163,17 +175,72 @@ $pathPrefix = '';
     footer div[style*='text-align: center; margin-bottom: 30px;'] {
       padding: 10px 0 !important;
     }
-    /* Stack form name fields vertically on mobile */
-    footer div[style*='display: flex; gap: 10px;'] {
-      flex-direction: column !important;
-      gap: 8px !important;
+    footer .footer-form-names {
+      flex-direction: column;
     }
-    footer input[type='text'],
-    footer input[type='email'],
-    footer textarea {
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
+  }
+
+  #footer-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  #footer-contact-form .footer-form-names {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+  }
+
+  #footer-contact-form input,
+  #footer-contact-form textarea,
+  #footer-contact-form button {
+    width: 100%;
+    box-sizing: border-box;
+    font: inherit;
+  }
+
+  #footer-contact-form .footer-form-names input {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  #footer-contact-form input,
+  #footer-contact-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    background: transparent;
+    color: #fff;
+  }
+
+  #footer-contact-form textarea {
+    min-height: 88px;
+    resize: vertical;
+  }
+
+  #footer-contact-form input::placeholder,
+  #footer-contact-form textarea::placeholder {
+    color: #ccc;
+  }
+
+  #footer-contact-form button[type='submit'] {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 5px;
+    background: #8bc34a;
+    color: #fff;
+    font-size: 1em;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
   }
   @media (max-width: 400px) {
     footer {
@@ -197,3 +264,44 @@ $pathPrefix = '';
     background: #8bc34a !important;
   }
 </style>
+<script>
+(function () {
+  var phoneRe = /\b0\d{2,5}\s\d{3,4}\s\d{3,4}\b/g;
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (node) {
+      if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+      var parent = node.parentElement;
+      if (!parent || parent.closest('script, style, textarea, code, .lpg-nowrap, a[href^="tel:"], a[href^="mailto:"], a[href^="http"]')) {
+        return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function (node) {
+    var text = node.nodeValue.replace(/([A-Za-z0-9])-([A-Za-z0-9])/g, '$1\u2011$2');
+    phoneRe.lastIndex = 0;
+    if (text === node.nodeValue && !phoneRe.test(text)) return;
+    phoneRe.lastIndex = 0;
+    if (!phoneRe.test(text)) {
+      node.nodeValue = text;
+      return;
+    }
+    phoneRe.lastIndex = 0;
+    var frag = document.createDocumentFragment();
+    var last = 0;
+    var match;
+    while ((match = phoneRe.exec(text))) {
+      if (match.index > last) frag.appendChild(document.createTextNode(text.slice(last, match.index)));
+      var span = document.createElement('span');
+      span.className = 'lpg-nowrap';
+      span.textContent = match[0].replace(/ /g, '\u00a0');
+      frag.appendChild(span);
+      last = match.index + match[0].length;
+    }
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    node.parentNode.replaceChild(frag, node);
+  });
+})();
+</script>

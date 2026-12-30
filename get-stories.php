@@ -22,10 +22,10 @@ Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in as
     ],
     [
         'title' => 'Christmas Stocking Hunt 2026',
-        'description' => 'Join Palmers Green Town Centre for the Christmas Stocking Hunt.
+        'description' => 'The Palmers Green Town Centre Christmas Stocking Hunt has finished.
 
 **Saturday 5th December 2026 · 3:30 PM at Hommix & Bloomsbury Court Interiors**
-Prize draw, with first prize a FujiFilm Instax camera with films and accessories. Face painting, bauble decorating, letters to Santa and festive treats for all participants. Stockings will be displayed in town centre shops from 28 November until 5 December. All under 12s must be accompanied by an adult.
+The prize draw took place at Hommix and Bloomsbury Court Interiors. Thank you to everyone who took part, and to the town centre shops that displayed the stockings.
 
 Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council. 2026 sponsors: Hommix and Bloomsbury Court Interiors.',
         'author' => 'LOVEPALMERSGREEN',
@@ -40,7 +40,7 @@ Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in as
 **Thursday 26th November 2026**
 10% off at Aksular Restaurant, 232–234 Green Lanes. Drinks and set menus excluded; cannot be combined with other offers.
 
-Also taking part in the Palmers Green Christmas Stocking Hunt on **Saturday 5th December 2026**. Book on 020 8886 3503 or aksularpalmersgreen.com.',
+Also took part in the Palmers Green Christmas Stocking Hunt on **Saturday 5th December 2026**. Book on 020 8886 3503 or aksularpalmersgreen.com.',
         'author' => 'LOVEPALMERSGREEN',
         'image_url_mobile' => 'images/aksular-christmas2026.png',
         'image_url_desktop' => 'images/aksular-christmas2026.png',

@@ -1,5 +1,5 @@
 <!DOCTYPE html><!--  Last Published: Sun May 04 2025 23:45:14 GMT+0000 (Coordinated Universal Time)  -->
-<html data-wf-page="68052bf8ebd77b444f90ca88" data-wf-site="67f01a4044bdf3418dd536a4">
+<html lang="en" data-wf-page="68052bf8ebd77b444f90ca88" data-wf-site="67f01a4044bdf3418dd536a4">
 <head>
   <meta charset="utf-8">
   <title>Committee | Love Palmers Green Business Association, Palmers Green N13</title>
@@ -51,6 +51,7 @@
   <link href="css/stories-display.css" rel="stylesheet" type="text/css">
   <link href="css/header-styles.css" rel="stylesheet" type="text/css">
   <link href="css/wider-layout.css" rel="stylesheet" type="text/css">
+  <link href="css/news-layout.css" rel="stylesheet" type="text/css">
   <script src="js/dynamic-adaptation.js" defer></script>
   
   <!-- Mobile padding for Stories and News section -->
@@ -86,68 +87,59 @@
   </style>
 
 </head>
-<body style="background: #f7f7f7; margin: 0; padding: 0; min-height: 100vh;">
+<body class="inner-page">
   <?php include('header.php'); ?>
-  <div style="max-width: 1200px; margin: 32px auto 0 auto; padding: 0 16px;">
-    <div style="background: #8bc34a; color: #fff; border-radius: 0; padding: 18px 0 14px 0; text-align: center; font-size: 2.2em; font-weight: 600; letter-spacing: -1px; margin-bottom: 32px;">Committee Members</div>
-    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;">
-      <!-- Nominated Committee Members -->
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/Costas-Geogiou.png" alt="Costas Georgiou" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Costas Georgiou</div>
-        <div style="color: #666; font-size: 1em;">Chairman</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/Tony-Ourris.png" alt="Tony Ourris" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Tony Ourris</div>
-        <div style="color: #666; font-size: 1em;">Vice Chairman</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/Girl.png" alt="Haroulla Psaras" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Haroulla Psaras</div>
-        <div style="color: #666; font-size: 1em;">Secretary</div>
-      </div>
-      <!-- Committee Members -->
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/Parimal-Bhatt.png" alt="Parimal Bhatt" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Parimal Bhatt</div>
-        <div style="color: #666; font-size: 1em;">Committee Member</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/Kiri.png" alt="Kyriacos Constantinou" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Kyriacos Constantinou</div>
-        <div style="color: #666; font-size: 1em;">Committee Member</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/boy.png" alt="Paul Mandel" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Paul Mandel</div>
-        <div style="color: #666; font-size: 1em;">Committee Member</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/boy.png" alt="Mr. Ozan" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Mr. Ozan</div>
-        <div style="color: #666; font-size: 1em;">Committee Member</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/boy.png" alt="Perry Bhatt" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Perry Bhatt</div>
-        <div style="color: #666; font-size: 1em;">Committee Member</div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 24px 12px; display: flex; flex-direction: column; align-items: center;">
-        <img src="images/Girl.png" alt="Reverend Julie Coleman" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 16px;">
-        <div style="font-weight: 700; color: #222; font-size: 1.1em;">Reverend Julie Coleman</div>
-        <div style="color: #666; font-size: 1em;">Committee Member</div>
-      </div>
+  <main class="inner-wrap">
+    <p class="lpg-kicker">Love Palmers Green</p>
+    <h1>Committee <span>members</span></h1>
+    <div class="committee-grid">
+      <article class="committee-card">
+        <img src="images/Costas-Geogiou.png" alt="Costas Georgiou">
+        <p class="committee-name">Costas Georgiou</p>
+        <p class="committee-role">Chairman</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/Tony-Ourris.png" alt="Tony Ourris">
+        <p class="committee-name">Tony Ourris</p>
+        <p class="committee-role">Vice Chairman</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/Girl.png" alt="Haroulla Psaras">
+        <p class="committee-name">Haroulla Psaras</p>
+        <p class="committee-role">Secretary</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/Parimal-Bhatt.png" alt="Parimal Bhatt">
+        <p class="committee-name">Parimal Bhatt</p>
+        <p class="committee-role">Committee Member</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/Kiri.png" alt="Kyriacos Constantinou">
+        <p class="committee-name">Kyriacos Constantinou</p>
+        <p class="committee-role">Committee Member</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/boy.png" alt="Paul Mandel">
+        <p class="committee-name">Paul Mandel</p>
+        <p class="committee-role">Committee Member</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/boy.png" alt="Mr. Ozan">
+        <p class="committee-name">Mr. Ozan</p>
+        <p class="committee-role">Committee Member</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/boy.png" alt="Perry Bhatt">
+        <p class="committee-name">Perry Bhatt</p>
+        <p class="committee-role">Committee Member</p>
+      </article>
+      <article class="committee-card">
+        <img src="images/Girl.png" alt="Reverend Julie Coleman">
+        <p class="committee-name">Reverend Julie Coleman</p>
+        <p class="committee-role">Committee Member</p>
+      </article>
     </div>
-    <style>
-      @media (max-width: 991px) {
-        div[style*='grid-template-columns'] { grid-template-columns: repeat(2, 1fr) !important; }
-      }
-      @media (max-width: 600px) {
-        div[style*='grid-template-columns'] { grid-template-columns: 1fr !important; }
-      }
-    </style>
-  </div>
+  </main>
   <?php include 'footer.php'; ?>
   <!-- Remove the Back to Top Button and its scripts -->
 

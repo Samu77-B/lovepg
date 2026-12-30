@@ -383,7 +383,7 @@
         "name": "What events are on in Palmers Green and North London?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Love Palmers Green organises community events in Palmers Green Town Centre. The Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026 and the tree is now lit. Watch the switch-on at https://www.youtube.com/watch?v=dInjnIB-Sz8. Next is the Christmas Stocking Hunt prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. Upcoming events are listed on lovepalmersgreen.com."
+          "text": "Love Palmers Green organises community events in Palmers Green Town Centre. The Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026 and the tree is now lit. Watch the switch-on at https://www.youtube.com/watch?v=dInjnIB-Sz8. The Christmas Stocking Hunt has finished; the prize draw took place on Saturday 5 December 2026 at Hommix and Bloomsbury Court Interiors. Events are listed on lovepalmersgreen.com."
         }
       }
     ]
@@ -453,7 +453,7 @@
       {
         "@type": "Event",
         "name": "Christmas Stocking Hunt",
-        "description": "Palmers Green Town Centre Christmas Stocking Hunt. Prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. First prize FujiFilm Instax camera with films and accessories. Face painting, bauble decorating, letters to Santa and festive treats. Stockings displayed in town centre shops from 28 November to 5 December 2026. Under 12s must be accompanied by an adult. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council.",
+        "description": "Palmers Green Town Centre Christmas Stocking Hunt. The prize draw took place on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. The hunt has finished. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council.",
         "startDate": "2026-12-05T15:30:00",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -485,7 +485,7 @@
       {
         "@type": "Event",
         "name": "Aksular Christmas lights, festive delights",
-        "description": "10% off at Aksular Restaurant, Palmers Green, on Thursday 26 November 2026. Drinks and set menus excluded. Also taking part in the Palmers Green Christmas Stocking Hunt on Saturday 5 December 2026.",
+        "description": "10% off at Aksular Restaurant, Palmers Green, on Thursday 26 November 2026. Drinks and set menus excluded. Also took part in the Palmers Green Christmas Stocking Hunt on Saturday 5 December 2026.",
         "startDate": "2026-11-26",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -543,6 +543,7 @@
   <link href="css/stories-display.css" rel="stylesheet" type="text/css">
   <link href="css/header-styles.css" rel="stylesheet" type="text/css">
   <link href="css/wider-layout.css" rel="stylesheet" type="text/css">
+  <link href="css/news-layout.css" rel="stylesheet" type="text/css">
   <script src="js/dynamic-adaptation.js" defer></script>
   
   <!-- Mobile padding for Stories and News section -->
@@ -1371,6 +1372,11 @@
       }
     }
     
+    /* Hero hidden while the homepage moves to a news layout */
+    .lpg-hero-hidden {
+      display: none !important;
+    }
+
     /* Hero Banner Image Styles + Parallax */
     .hero-banner-image {
       display: block;
@@ -1561,7 +1567,8 @@
 </head>
 <body class="body home-page" style="background-color: #ffffff;">
   <?php include 'header.php'; ?>
-  <div class="hero cc-store-home-wrap" style="background-color: #ffffff; width: 100vw; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; max-width: 100%; overflow: hidden;">
+  <!-- Hero hidden for news-layout work; restore when the redesign is ready -->
+  <div class="hero cc-store-home-wrap lpg-hero-hidden" hidden style="background-color: #ffffff; width: 100vw; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; max-width: 100%; overflow: hidden;">
     <div id="hero-intro" class="intro-header hero-parallax-wrap" style="background-color: #ffffff; background-image: none; width: 100vw; height: 50vh; padding-left: 0; padding-right: 0; margin-left: 0; margin-right: 0; position: relative; overflow: hidden;">
       <div class="hero-parallax-inner">
         <img src="images/LPG-Xmas2025-PillerBox.jpg" alt="Christmas lights on Aldermans Hill, Palmers Green, with a snow-covered Christmas tree and shop fronts" class="hero-banner-image">
@@ -1569,10 +1576,36 @@
     </div>
   </div>
 
+  <section class="lpg-open" id="home-intro" aria-labelledby="home-title">
+    <div class="lpg-wrap">
+      <p class="lpg-kicker">Green Lanes Business Association · Est. 1992</p>
+      <h1 id="home-title">Supporting local <span>businesses</span></h1>
+      <div class="lpg-open-copy">
+        <p>Love Palmers Green, formerly the Green Lanes Business Association, has connected shops, cafes and services in Palmers Green, North London N13, since 1992. Promoting our shopping area, bringing community together.</p>
+        <p class="lpg-open-links"><a href="#events">Events</a> · <a href="#business-directory">Directory</a> · <a href="#contact">Contact</a></p>
+      </div>
+      <dl class="lpg-stats">
+        <div>
+          <dt>1992</dt>
+          <dd>Serving the Palmers Green high street</dd>
+        </div>
+        <div>
+          <dt>N13</dt>
+          <dd>Green Lanes, Aldermans Hill and The Triangle</dd>
+        </div>
+        <div>
+          <dt>GLBA</dt>
+          <dd>Local businesses, events and community</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
   <section class="lpg-campaign" id="betting-shop-objection" aria-labelledby="campaign-title">
+    <p class="lpg-kicker">High street campaign</p>
     <p class="lpg-campaign-brand"><span class="love">LOVE</span><span class="palmers">PALMERS</span><span class="green">GREEN</span><span class="dotcom">.com</span></p>
     <p class="lpg-campaign-tag">Green Lanes Business Association • Est. 1992</p>
-    <h2 id="campaign-title">Our high street deserves better shops<br><span class="red">not another betting shop</span></h2>
+    <h2 id="campaign-title"><span class="campaign-line">Our high street</span> <span class="campaign-line">deserves better shops</span> <span class="red">not another betting shop</span></h2>
     <p class="lpg-campaign-place">Former Poundland • 341–343 Green Lanes</p>
     <p class="lpg-campaign-submit">Submit two separate objections</p>
     <div class="lpg-campaign-actions">
@@ -1601,7 +1634,7 @@
       <div class="festive-text-content">
         <span class="halloween-sponsor">The lights are lit</span>
         <p class="festive-subtitle">Thursday 26th November 2026</p>
-        <h2 class="festive-title" id="christmas-title">Christmas Tree Lights</h2>
+        <h2 class="festive-title" id="christmas-title">Christmas tree <span>lights</span></h2>
         <p class="festive-dates">The Triangle, Palmers Green Town Centre</p>
         <p class="festive-description">Thank you to everyone who came to the switch-on. The Christmas tree is now lit at The Triangle.</p>
         <p class="festive-details">Carol singing by <a href="https://adornedgospelchoir.com/" target="_blank" rel="noopener noreferrer">Adorned Community Gospel Choir</a> and St Monica’s School Choir. Organised by Love Palmers Green / Green Lanes Business Association (GLBA), in association with Enfield Council, with thanks to 2026 sponsors Hommix and Bloomsbury Court Interiors. Please support your local shops in Palmers Green.</p>
@@ -1609,20 +1642,22 @@
       </div>
     </div>
 
-    <div class="lights-video">
-      <iframe src="https://www.youtube.com/embed/dInjnIB-Sz8" title="Palmers Green Christmas Tree Lights switch-on 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
+    <div class="lights-media">
+      <div class="lights-video">
+        <iframe src="https://www.youtube.com/embed/dInjnIB-Sz8" title="Palmers Green Christmas Tree Lights switch-on 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
 
-    <div class="lights-gallery">
-      <a class="js-lightbox" href="images/xmas-lights-2026-tree.jpg">
-        <img src="images/xmas-lights-2026-tree.jpg" alt="Crowd at The Triangle as the Palmers Green Christmas tree lights shine">
-      </a>
-      <a class="js-lightbox" href="images/xmas-lights-2026-community.jpg">
-        <img src="images/xmas-lights-2026-community.jpg" alt="Families and local guests at the Palmers Green Christmas Tree Lights switch-on">
-      </a>
-      <a class="js-lightbox" href="images/xmas-lights-2026-elves.jpg">
-        <img src="images/xmas-lights-2026-elves.jpg" alt="Festive helpers at the Palmers Green Christmas Tree Lights switch-on">
-      </a>
+      <div class="lights-gallery">
+        <a class="js-lightbox" href="images/xmas-lights-2026-tree.jpg">
+          <img src="images/xmas-lights-2026-tree.jpg" alt="Crowd at The Triangle as the Palmers Green Christmas tree lights shine">
+        </a>
+        <a class="js-lightbox" href="images/xmas-lights-2026-community.jpg">
+          <img src="images/xmas-lights-2026-community.jpg" alt="Families and local guests at the Palmers Green Christmas Tree Lights switch-on">
+        </a>
+        <a class="js-lightbox" href="images/xmas-lights-2026-elves.jpg">
+          <img src="images/xmas-lights-2026-elves.jpg" alt="Festive helpers at the Palmers Green Christmas Tree Lights switch-on">
+        </a>
+      </div>
     </div>
 
     <div class="halloween-subevents">
@@ -1643,17 +1678,19 @@
   </section>
 
   <section class="lpg-events-calendar" id="events" aria-labelledby="events-heading">
-    <h2 id="events-heading">Upcoming Community Events</h2>
-    <p class="events-intro">A family stocking hunt — organised by Love Palmers Green / GLBA — plus festive restaurant offers along Green Lanes.</p>
+    <div class="lpg-section-head">
+      <h2 id="events-heading">Community <span class="accent">events</span>.</h2>
+      <p class="events-intro">The Christmas Stocking Hunt has finished. Thank you to everyone who took part, and to the shops along Green&nbsp;Lanes.</p>
+    </div>
     <div class="lpg-events-grid">
       <article class="lpg-event-card christmas" id="stocking-hunt-2026">
         <a href="images/stocking-hunt-2026.png" target="_blank" rel="noopener noreferrer" aria-label="Open Christmas Stocking Hunt 2026 poster">
           <img src="images/stocking-hunt-2026.png" alt="Palmers Green Town Centre Christmas Stocking Hunt 2026 poster, prize draw Saturday 5 December">
         </a>
         <div class="event-body">
-          <div class="event-date">Saturday 5 December 2026 · 3:30 PM</div>
+          <div class="event-date">Saturday 5 December 2026 · Finished</div>
           <h3>Christmas Stocking Hunt</h3>
-          <p>Prize draw at Hommix &amp; Bloomsbury Court Interiors. First prize: FujiFilm Instax camera. Face painting, bauble decorating, letters to Santa and festive treats. Stockings in town centre shops from 28 November. Under 12s must be with an adult.</p>
+          <p>The prize draw took place at Hommix &amp; Bloomsbury Court Interiors. Thank you to everyone who joined the town centre hunt, and to the shops that displayed the stockings.</p>
           <a class="event-link" href="images/stocking-hunt-2026.png" target="_blank" rel="noopener noreferrer">View poster</a>
         </div>
       </article>
@@ -1663,7 +1700,7 @@
           <div class="directory-offer">10% OFF</div>
           <div class="event-date">Thursday 26 November 2026</div>
           <h3>Aksular: Christmas lights, festive delights</h3>
-          <p>Authentic Turkish cuisine at 232–234 Green Lanes. 10% off on switch-on night. Also part of the Christmas Stocking Hunt on Saturday 5 December. Drinks and set menus excluded.</p>
+          <p>Authentic Turkish cuisine at 232–234 Green Lanes. 10% off on switch-on night. Also took part in the Christmas Stocking Hunt on Saturday 5 December. Drinks and set menus excluded.</p>
           <a class="event-link" href="https://aksularpalmersgreen.com/" target="_blank" rel="noopener noreferrer">Book a table</a>
         </div>
       </article>
@@ -1689,9 +1726,9 @@
   
   <section style="background-color: #f8f8f8; padding: 40px 0;">
     <div class="w-layout-blockcontainer container-5 w-container">
-      <h1 class="scriptheading">Welcome to Love Palmers Green</h1>
+      <h2 class="scriptheading">Welcome to Love Palmers <span>Green</span></h2>
       
-      <p class="paragraph intro-lead" style="font-size: 1.4em; line-height: 1.5; margin-bottom: 28px; max-width: 48em; color: #333;">For over three decades, the Love Palmers Green community has been dedicated to supporting and connecting the vibrant business community of <strong>Palmers Green, North London</strong>. Formerly known as the <strong>Green Lanes Business Association (GLBA)</strong>, our association has been a cornerstone of the area since 1992.</p>
+      <p class="paragraph intro-lead" style="font-size: 1.4em; line-height: 1.5; margin-bottom: 28px; max-width: 40em; color: #333;">For over three decades, the Love Palmers Green community has been dedicated to supporting and connecting the vibrant business community of <strong>Palmers Green, North London</strong>. Formerly known as the <strong>Green Lanes Business Association (GLBA)</strong>, our association has been a cornerstone of the area since&nbsp;1992.</p>
       
       <div class="intro-columns" style="display: flex; flex-wrap: wrap; gap: 24px 32px; margin-bottom: 20px;">
         <div class="intro-column" style="flex: 1 1 280px; padding: 0; min-width: 0;">
@@ -1703,12 +1740,12 @@
       </div>
 
       <section class="lpg-aeo" id="about-palmers-green" aria-labelledby="about-pg-heading" style="padding: 0; margin: 28px 0 32px 0;">
-        <h2 id="about-pg-heading">Palmers Green, North London</h2>
+        <h2 id="about-pg-heading">Palmers Green, North <span>London</span></h2>
         <p class="aeo-lead aeo-answer">Palmers Green is a North London neighbourhood in the London Borough of Enfield, postcode N13. The town centre runs along Green Lanes and Aldermans Hill around The Triangle, with independent shops, cafes, restaurants and services — many family-run — across about 235 retail premises. Broomfield Park sits beside the high street. Love Palmers Green (formerly Green Lanes Business Association) has supported this shopping area since 1992.</p>
         <div class="aeo-grid">
           <article>
             <h3>Moving to Palmers Green, London</h3>
-            <p class="aeo-answer">If you are moving to Palmers Green, start with the high street: Green Lanes, Aldermans Hill and The Triangle are the local shops, cafes and services. Use our <a href="#business-directory">business directory</a> for Palmers Green N13 listings, and <a href="#events">community events</a> for what is on. Council services such as bins, parking and planning are with Enfield Council on 020 8379 1000 (Monday to Friday, 9am to 5pm).</p>
+            <p class="aeo-answer">If you are moving to Palmers Green, start with the high street: Green Lanes, Aldermans Hill and The Triangle are the local shops, cafes and services. Use our <a href="#business-directory">business directory</a> for Palmers Green N13 listings, and <a href="#events">community events</a> for what is on. Council services such as bins, parking and planning are with Enfield Council on <span class="lpg-nowrap">020&nbsp;8379&nbsp;1000</span> (Monday to Friday, 9am to 5pm).</p>
           </article>
           <article>
             <h3>Local businesses and North London events</h3>
@@ -1717,22 +1754,11 @@
         </div>
       </section>
       
-      <div class="enfield-contact" style="background-color: #f5f5f5; padding: 15px; border-radius: 8px; margin-bottom: 25px; text-align: center;">
-        <p style="font-size: 1.1em; margin: 0;"><strong>Enfield Council contact number:</strong> <a href="tel:02083791000" style="color: #444; text-decoration: underline; font-weight: bold;">020 8379 1000</a></p>
-        <p style="font-size: 0.95em; margin: 5px 0 0 0; color: #555;">This number is available Monday to Friday, 9am to 5pm</p>
-        <style>
-          @media screen and (max-width: 767px) {
-            .enfield-contact a {
-              display: inline-block;
-              background: linear-gradient(to bottom, #555555, #333333, #222222);
-              color: white !important;
-              padding: 6px 12px;
-              border-radius: 4px;
-              text-decoration: none !important;
-              margin-top: 5px;
-            }
-          }
-        </style>
+      <div class="enfield-contact">
+        <p class="enfield-kicker">Council services</p>
+        <p class="enfield-label">Enfield Council contact number</p>
+        <p class="enfield-number"><a href="tel:02083791000">020 8379 1000</a></p>
+        <p class="enfield-hours">Monday to Friday, 9am to 5pm. Use this number for bins, parking and planning.</p>
       </div>
       
       <!-- Quick Link Cards -->
@@ -1747,7 +1773,7 @@
         
         <a href="history.php" class="lpg-link-card">
           <div class="lpg-link-card-title"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px; vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>History</div>
-          <div class="lpg-link-card-description">Discover the rich history of our community in photos</div>
+          <div class="lpg-link-card-description">Discover the rich history of our community in&nbsp;photos</div>
         </a>
         
         <a href="the-commitee.php" class="lpg-link-card">
@@ -1762,7 +1788,7 @@
         
         <a href="#events" class="lpg-link-card">
           <div class="lpg-link-card-title"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 10px; vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>Events</div>
-          <div class="lpg-link-card-description">Christmas Tree Lights 2026 and high street hunts</div>
+          <div class="lpg-link-card-description">Christmas Tree Lights 2026 and high street&nbsp;hunts</div>
         </a>
         
         <a href="#business-directory" class="lpg-link-card">
@@ -1772,8 +1798,8 @@
       </div>
 
       <section class="lpg-aeo" id="local-faq" aria-labelledby="faq-heading" style="padding: 0; margin: 36px 0 10px 0;">
-        <h2 id="faq-heading">Palmers Green questions</h2>
-        <p class="aeo-lead">Quick answers about the Palmers Green area, local businesses, North London events, and moving to N13.</p>
+        <h2 id="faq-heading">Palmers Green <span>questions</span></h2>
+        <p class="aeo-lead">Quick answers about the Palmers Green area, local businesses, North London events, and moving to&nbsp;N13.</p>
         <div class="aeo-grid">
           <article>
             <h3>Where is Palmers Green in London?</h3>
@@ -1781,7 +1807,7 @@
           </article>
           <article>
             <h3>What is Palmers Green like if I am moving here?</h3>
-            <p class="aeo-answer">It is a North London high-street neighbourhood with independent shops, cafes, restaurants, salons and services. Broomfield Park and The Triangle are local landmarks. Use our business directory for shops and our events list for what is on. Enfield Council handles bins, parking and planning on 020 8379 1000.</p>
+            <p class="aeo-answer">It is a North London high-street neighbourhood with independent shops, cafes, restaurants, salons and services. Broomfield Park and The Triangle are local landmarks. Use our business directory for shops and our events list for what is on. Enfield Council handles bins, parking and planning on <span class="lpg-nowrap">020&nbsp;8379&nbsp;1000</span>.</p>
           </article>
           <article>
             <h3>Where can I find local business information in North London?</h3>
@@ -1789,7 +1815,7 @@
           </article>
           <article>
             <h3>What events are on in Palmers Green?</h3>
-            <p class="aeo-answer">The Palmers Green Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026 and the tree is now lit. Watch the <a href="#christmas-2026">switch-on video and photos</a>. Next is the Christmas Stocking Hunt prize draw on Saturday 5 December 2026 at 3:30 PM at Hommix and Bloomsbury Court Interiors. See <a href="#events">upcoming events</a>.</p>
+            <p class="aeo-answer">The Palmers Green Christmas Tree Lights were switched on at The Triangle on Thursday 26 November 2026 and the tree is now lit. Watch the <a href="#christmas-2026">switch-on video and photos</a>. The Christmas Stocking Hunt has finished; the prize draw took place on Saturday 5 December 2026 at Hommix and Bloomsbury Court Interiors. See <a href="#events">community events</a>.</p>
           </article>
         </div>
       </section>
@@ -1801,8 +1827,8 @@
           
           <!-- Live Local News Feed -->
           <div class="news-section" style="margin-top: 60px;">
-            <h2 class="heading-jumbo-small">Live Local News</h2>
-            <p class="paragraph-light">Live feed from local sources around Palmers Green and Enfield</p>
+            <h2 class="heading-jumbo-small">Live local <span>news</span></h2>
+            <p class="paragraph-light section-intro">Live feed from local sources around Palmers Green and Enfield</p>
             
             <div class="news-controls" style="display: flex; justify-content: flex-end; margin: 20px 0;">
               <button id="refresh-news-button" style="padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer; background: linear-gradient(to bottom, #555555, #333333, #222222); color: white;">
@@ -2440,8 +2466,8 @@
         <!-- Business Directory Section -->
         <div id="business-directory" class="newsdiv" style="margin-top: 40px;">
           <div class="motto-wrap">
-            <div class="heading-jumbo-small">Palmers Green Business Directory<br></div>
-            <p class="paragraph-light">Discover local businesses in Palmers Green. Filter by category to find exactly what you're looking for.</p>
+            <div class="heading-jumbo-small">Business <span>directory</span></div>
+            <p class="paragraph-light section-intro">Discover local businesses in Palmers Green. Filter by category to find exactly what you're looking for.</p>
           </div>
           
           <div id="category-filters" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
@@ -2465,7 +2491,7 @@
           <!-- Business Listings Container -->
           <div id="business-listings-container">
             <!-- Cafés & Restaurants Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Cafés & Restaurants</h2>
+            <h2 class="directory-category">Cafés &amp; <span>Restaurants</span></h2>
             
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="cafe" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
@@ -2772,7 +2798,7 @@
             </div>
             
             <!-- Retail Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Retail</h2>
+            <h2 class="directory-category"><span>Retail</span></h2>
             
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="retail" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
@@ -2823,7 +2849,7 @@
             </div>
             
             <!-- Delis & Specialty Food Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Delis & Specialty Food</h2>
+            <h2 class="directory-category">Delis &amp; Specialty <span>Food</span></h2>
             
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="deli" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
@@ -2921,7 +2947,7 @@
             </div>
             
             <!-- Professional Services Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Professional Services</h2>
+            <h2 class="directory-category">Professional <span>Services</span></h2>
             
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="service" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
@@ -3046,7 +3072,7 @@
             </div>
             
             <!-- Health & Beauty Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Health & Beauty</h2>
+            <h2 class="directory-category">Health &amp; <span>Beauty</span></h2>
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="health" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
                 <h3 style="margin-top: 0; margin-bottom: 10px;">Fab Hair London</h3>
@@ -3153,7 +3179,7 @@
             </div>
             
             <!-- Charity Shops Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Charity Shops</h2>
+            <h2 class="directory-category">Charity <span>Shops</span></h2>
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="charity" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
                 <h3 style="margin-top: 0; margin-bottom: 10px;">Philanthropy London</h3>
@@ -3170,7 +3196,7 @@
             </div>
 
             <!-- Pubs & Bars Section -->
-            <h2 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Pubs &amp; Bars</h2>
+            <h2 class="directory-category">Pubs &amp; <span>Bars</span></h2>
             <div class="business-listings" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
               <div class="business-item" data-category="pub" style="flex: 1 1 300px; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background-color: #fff;">
                 <h3 style="margin-top: 0; margin-bottom: 10px;">The Fox Pub</h3>
@@ -3356,35 +3382,35 @@
     </div>
   </section>
   
-  <div id="contact" class="hero greysection" style="padding: 40px 0;">
-    <div class="container" style="padding: 0 20px; margin: 0 auto;">
-      <div class="w-layout-grid contact-form-grid" style="display: flex; flex-wrap: wrap; gap: 20px; padding: 20px;">
-        <div id="w-node-cec23962-3070-cb68-f915-574cfb695438-8dd536ab" class="contact-form-wrap" style="flex: 1 1 300px; padding: 20px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+  <div id="contact" class="hero greysection">
+    <div class="container">
+      <div class="contact-form-grid">
+        <div class="contact-form-wrap">
           <div class="contact-form-heading-wrap">
-            <h2 class="contact-heading" style="font-size: 1.8em; margin-bottom: 10px;">Contact us</h2>
-            <div class="paragraph-light" style="font-size: 0.9em;">Feel free to contact us with your questions about Palmers Green business, ideas or suggestions. Use the contact form in the footer to get in touch.</div>
-            <div class="paragraph-light" style="font-size: 0.95em; margin-top: 16px; line-height: 1.6;">Green Lanes Business Association (GLBA), established 1992. Supporting local businesses, promoting our shopping area, bringing community together.</div>
+            <h2 class="contact-heading">Contact <span>us</span></h2>
+            <p class="section-intro">Feel free to contact us with your questions about Palmers Green business, ideas or suggestions. Use the contact form in the footer to get in touch.</p>
+            <p class="section-intro">Green Lanes Business Association (GLBA), established 1992. Supporting local businesses, promoting our shopping area, bringing community together.</p>
           </div>
         </div>
-        <div id="w-node-cec23962-3070-cb68-f915-574cfb69543f-8dd536ab" style="flex: 1 1 300px; padding: 20px; background-color: #f8f8f8; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
-          <div class="details-wrap" style="margin-bottom: 15px; padding: 8px;">
-            <div class="label" style="margin-bottom: 5px; font-weight: bold;">OUR OFFICE</div>
-            <div class="paragraph-light" style="line-height: 1.5;">Palmers Green<br>London N13</div>
+        <div class="contact-details">
+          <div class="details-wrap">
+            <div class="label">OUR OFFICE</div>
+            <div class="paragraph-light">Palmers Green<br>London N13</div>
           </div>
-          <div class="details-wrap" style="margin-bottom: 15px; padding: 8px;">
-            <div class="label" style="margin-bottom: 5px; font-weight: bold;">WORKING HOURS</div>
-            <div class="paragraph-light" style="line-height: 1.5;">9AM - 6PM, Mon to Fri</div>
+          <div class="details-wrap">
+            <div class="label">WORKING HOURS</div>
+            <div class="paragraph-light">9AM - 6PM, Mon to Fri</div>
           </div>
-          <div class="details-wrap" style="margin-bottom: 15px; padding: 8px;">
-            <div class="label" style="margin-bottom: 5px; font-weight: bold;">MEMBERSHIP &amp; CHRISTMAS ADVERTISING</div>
-            <div class="paragraph-light" style="line-height: 1.5;">Costas<br>
+          <div class="details-wrap">
+            <div class="label">MEMBERSHIP &amp; CHRISTMAS ADVERTISING</div>
+            <div class="paragraph-light">Costas<br>
               <a href="tel:+447943198198">07943 198 198</a><br>
               <a href="mailto:costas@lovepalmersgreen.com">costas@lovepalmersgreen.com</a>
             </div>
           </div>
-          <div class="details-wrap" style="margin-bottom: 15px; padding: 8px;">
-            <div class="label" style="margin-bottom: 5px; font-weight: bold;">CONTACT</div>
-            <a href="mailto:contact@lovepalmersgreen.com?subject=You&#x27;ve%20got%20mail!" class="contact-email-link" style="display: inline-block; margin-top: 5px;">contact@lovepalmersgreen.com</a>
+          <div class="details-wrap">
+            <div class="label">CONTACT</div>
+            <a href="mailto:contact@lovepalmersgreen.com?subject=You&#x27;ve%20got%20mail!" class="contact-email-link">contact@lovepalmersgreen.com</a>
           </div>
         </div>
       </div>

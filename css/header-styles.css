@@ -43,6 +43,36 @@
   position: relative !important;
 }
 
+#main-header.site-header .header-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 22px !important;
+  margin-left: auto !important;
+  margin-right: 18px !important;
+  order: 2 !important;
+}
+
+#main-header.site-header .header-nav a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-family: 'Open Sans', sans-serif !important;
+  font-size: 0.92rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: lowercase !important;
+}
+
+#main-header.site-header .header-nav a:hover,
+#main-header.site-header .header-nav a:focus {
+  color: #f3c1c8 !important;
+}
+
+@media (max-width: 900px) {
+  #main-header.site-header .header-nav {
+    display: none !important;
+  }
+}
+
 /* Logo - Left Aligned */
 #main-header.site-header .header-logo-link {
   display: block !important;
@@ -78,7 +108,7 @@
   flex: 0 0 auto !important;
   gap: 5px !important;
   outline: none !important;
-  order: 2 !important;
+  order: 3 !important;
 }
 
 #main-header.site-header .hamburger-btn:focus {
@@ -153,9 +183,10 @@ body {
   padding-top: 140px !important;
 }
 
-/* Home page: no top gap so hero image goes to the top (header overlays hero) */
-body.home-page {
-  padding-top: 0 !important;
+/* Home page: header clearance while the hero image is hidden for the news layout */
+body.home-page,
+body.inner-page {
+  padding-top: 84px !important;
   margin-top: 0 !important;
 }
 
@@ -186,8 +217,9 @@ body.home-page {
     padding-top: 120px !important;
   }
 
-  body.home-page {
-    padding-top: 0 !important;
+  body.home-page,
+  body.inner-page {
+    padding-top: 72px !important;
   }
 }
 
@@ -217,7 +249,8 @@ body.home-page {
     padding-top: 100px !important;
   }
 
-  body.home-page {
-    padding-top: 0 !important;
+  body.home-page,
+  body.inner-page {
+    padding-top: 64px !important;
   }
 }

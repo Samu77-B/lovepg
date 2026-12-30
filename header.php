@@ -31,6 +31,34 @@
   margin: 0 !important;
   padding: 0 !important;
   text-decoration: none !important;
+  order: 1 !important;
+}
+#main-header .header-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 22px !important;
+  margin-left: auto !important;
+  margin-right: 18px !important;
+  order: 2 !important;
+}
+#main-header .header-nav a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 0.92rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+}
+#main-header .header-nav a:hover,
+#main-header .header-nav a:focus {
+  color: #f3c1c8 !important;
+}
+@media (max-width: 900px) {
+  #main-header .header-nav {
+    display: none !important;
+  }
+  #main-header .hamburger-btn {
+    margin-left: auto !important;
+  }
 }
 #main-header .header-logo-img {
   display: block !important;
@@ -55,6 +83,7 @@
   z-index: 100000 !important;
   flex: 0 0 auto !important;
   gap: 6px !important;
+  order: 3 !important;
 }
 #main-header .hamburger-line {
   display: block !important;
@@ -138,6 +167,14 @@
     <a href="index.php" class="header-logo-link">
       <img src="images/LPG_2025_Long_logo_White03.png" alt="Love Palmers Green Logo" class="header-logo-img">
     </a>
+
+    <nav class="header-nav" aria-label="Primary">
+      <a href="index.php#events">events</a>
+      <a href="index.php#business-directory">directory</a>
+      <a href="history.php">history</a>
+      <a href="our-vision.php">vision</a>
+      <a href="index.php#contact">contact</a>
+    </nav>
     
     <!-- Hamburger - Right -->
     <button id="hamburger-btn" class="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">

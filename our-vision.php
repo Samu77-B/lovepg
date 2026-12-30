@@ -51,6 +51,7 @@
   <link href="css/stories-display.css" rel="stylesheet" type="text/css">
   <link href="css/header-styles.css" rel="stylesheet" type="text/css">
   <link href="css/wider-layout.css" rel="stylesheet" type="text/css">
+  <link href="css/news-layout.css" rel="stylesheet" type="text/css">
   <script src="js/dynamic-adaptation.js" defer></script>
   
   <!-- Mobile padding for Stories and News section -->
@@ -86,39 +87,32 @@
     </style>
 
 </head>
-<body style="background: #f7f7f7; margin: 0; padding: 0; min-height: 100vh;">
+<body class="inner-page">
     <?php include('header.php'); ?>
-    <div style="max-width: 1000px; margin: 32px auto 0 auto; padding: 0 16px;">
-      <div style="background: #8bc34a; color: #fff; border-radius: 0; padding: 18px 0 14px 0; text-align: center; font-size: 2.2em; font-weight: 600; letter-spacing: -1px; margin-bottom: 32px;">Our Vision</div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 36px 32px 28px 32px; margin-bottom: 32px;">
-        <h2 style="color: #666; font-size: 2em; font-weight: 400; margin-bottom: 18px;">Philisophy</h2>
-        <div style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 18px; color: #444; font-size: 1.13em;">
-          To prosper and compete in a rapidly changing and challenging economic environment,  Palmers Green needs to be a more attractive place to shop and do business.
-        </div>
-        <div style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 18px; color: #444; font-size: 1.13em;">
-          Palmers Green offers a wide range of shops, restaurants and other service businesses, many run by local families who can give a friendly and personal service through the 235 retail premises. This must continue.
-        </div>
-        <div style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 18px; color: #444; font-size: 1.13em;">
-          We seek improvements that will attract more people to the area. We wish to see Enfield Council and any other body or business able and willing, fund  better Christmas decorations, seasonal floral displays, help businesses improve their shop fronts and window displays, maintain a safe environment through visible policing and discrete CCTV, at all times keeping the pavements litter free and in good repair.
-        </div>
-        <div style="border-left: 3px solid #bdbdbd; padding-left: 18px; color: #444; font-size: 1.13em;">
-          Continue the strong relationship the Association has with local schools and actively support them along with places of worship and community groups, celebrating the rich diversity of Palmers Green.
-        </div>
-      </div>
-      <div style="background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); padding: 36px 32px 28px 32px; margin-bottom: 32px;">
-        <h2 style="color: #666; font-size: 2em; font-weight: 400; margin-bottom: 18px;">Objectives</h2>
-        <ul style="list-style: none; padding: 0; margin: 0;">
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Protect and promote the interest of traders and businesses in Alderman’s Hill and Green Lanes in Palmers Green.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Represent the views of the business community on matters of common concern including planning, environment, business rates, parking and any other issue as it arises.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Lobby and engage with Members of Parliament, Borough Councillors and officers, other public bodies, residents groups and organisations regarding matters of concern.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Campaign actively to improve the business environment and local facilities affecting businesses.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Provide any information services for members on matters affecting our businesses and to circulate such information.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Organise meetings for members as appropriate.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; margin-bottom: 16px; color: #444; font-size: 1.13em;">Cultivate links between businesses and local shops in order that they may become aware of each other’s problems.</li>
-          <li style="border-left: 3px solid #bdbdbd; padding-left: 18px; color: #444; font-size: 1.13em;">Continue where possible to host the, Easter Egg hunt, summer Shopping Festival, and Christmas lights "switch on."</li>
+    <main class="inner-wrap">
+      <p class="lpg-kicker">Love Palmers Green</p>
+      <h1>Our <span>vision</span></h1>
+      <section class="vision-copy">
+        <h2 class="inner-subhead">Philisophy</h2>
+        <p>To prosper and compete in a rapidly changing and challenging economic environment,  Palmers Green needs to be a more attractive place to shop and do business.</p>
+        <p>Palmers Green offers a wide range of shops, restaurants and other service businesses, many run by local families who can give a friendly and personal service through the 235 retail premises. This must continue.</p>
+        <p>We seek improvements that will attract more people to the area. We wish to see Enfield Council and any other body or business able and willing, fund  better Christmas decorations, seasonal floral displays, help businesses improve their shop fronts and window displays, maintain a safe environment through visible policing and discrete CCTV, at all times keeping the pavements litter free and in good repair.</p>
+        <p>Continue the strong relationship the Association has with local schools and actively support them along with places of worship and community groups, celebrating the rich diversity of Palmers Green.</p>
+      </section>
+      <section class="vision-copy">
+        <h2 class="inner-subhead"><span>Objectives</span></h2>
+        <ul>
+          <li>Protect and promote the interest of traders and businesses in Alderman’s Hill and Green Lanes in Palmers Green.</li>
+          <li>Represent the views of the business community on matters of common concern including planning, environment, business rates, parking and any other issue as it arises.</li>
+          <li>Lobby and engage with Members of Parliament, Borough Councillors and officers, other public bodies, residents groups and organisations regarding matters of concern.</li>
+          <li>Campaign actively to improve the business environment and local facilities affecting businesses.</li>
+          <li>Provide any information services for members on matters affecting our businesses and to circulate such information.</li>
+          <li>Organise meetings for members as appropriate.</li>
+          <li>Cultivate links between businesses and local shops in order that they may become aware of each other’s problems.</li>
+          <li>Continue where possible to host the, Easter Egg hunt, summer Shopping Festival, and Christmas lights "switch on."</li>
         </ul>
-      </div>
-    </div>
+      </section>
+    </main>
   <?php include 'footer.php'; ?>
 
   <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=67f01a4044bdf3418dd536a4" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
